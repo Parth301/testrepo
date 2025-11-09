@@ -1,0 +1,1185 @@
+[2025-11-06 20:30:08] ====================================================================================================
+[2025-11-06 20:30:08] 📘 DOXCERR — Automated Directional Style Trainer (Skip-if-trained)
+[2025-11-06 20:30:08] ====================================================================================================
+[2025-11-06 20:30:08] ⚠️ No .docx or .pdf found in C:\Users\jaypa\OneDrive\Desktop\docxerr\data\research_paper
+[2025-11-06 20:30:08] ⚠️ No .docx or .pdf found in C:\Users\jaypa\OneDrive\Desktop\docxerr\data\srs
+[2025-11-06 20:30:08] ⚠️ No .docx or .pdf found in C:\Users\jaypa\OneDrive\Desktop\docxerr\data\thesis
+[2025-11-06 20:30:08] ⚠️ No .docx or .pdf found in C:\Users\jaypa\OneDrive\Desktop\docxerr\data\legal_document
+[2025-11-06 20:30:08] ⚠️ No .docx or .pdf found in C:\Users\jaypa\OneDrive\Desktop\docxerr\data\technical_report
+[2025-11-06 20:30:08] ⚠️ No .docx or .pdf found in C:\Users\jaypa\OneDrive\Desktop\docxerr\data\business_proposal
+[2025-11-06 20:30:08] 
+Total pairs to process: 30
+
+[2025-11-06 20:30:08] ================================================================================
+[2025-11-06 20:30:08] 🚀 Training model: research_paper → srs
+[2025-11-06 20:30:08] ⚠️ Not enough data for research_paper → srs, skipping.
+[2025-11-06 20:30:08] ================================================================================
+[2025-11-06 20:30:08] 🚀 Training model: research_paper → thesis
+[2025-11-06 20:30:08] ⚠️ Not enough data for research_paper → thesis, skipping.
+[2025-11-06 20:30:08] ================================================================================
+[2025-11-06 20:30:08] 🚀 Training model: research_paper → legal_document
+[2025-11-06 20:30:08] ⚠️ Not enough data for research_paper → legal_document, skipping.
+[2025-11-06 20:30:08] ================================================================================
+[2025-11-06 20:30:08] 🚀 Training model: research_paper → technical_report
+[2025-11-06 20:30:08] ⚠️ Not enough data for research_paper → technical_report, skipping.
+[2025-11-06 20:30:08] ================================================================================
+[2025-11-06 20:30:08] 🚀 Training model: research_paper → business_proposal
+[2025-11-06 20:30:08] ⚠️ Not enough data for research_paper → business_proposal, skipping.
+[2025-11-06 20:30:08] ================================================================================
+[2025-11-06 20:30:08] 🚀 Training model: srs → research_paper
+[2025-11-06 20:30:08] ⚠️ Not enough data for srs → research_paper, skipping.
+[2025-11-06 20:30:08] ================================================================================
+[2025-11-06 20:30:08] 🚀 Training model: srs → thesis
+[2025-11-06 20:30:08] ⚠️ Not enough data for srs → thesis, skipping.
+[2025-11-06 20:30:08] ================================================================================
+[2025-11-06 20:30:08] 🚀 Training model: srs → legal_document
+[2025-11-06 20:30:08] ⚠️ Not enough data for srs → legal_document, skipping.
+[2025-11-06 20:30:08] ================================================================================
+[2025-11-06 20:30:08] 🚀 Training model: srs → technical_report
+[2025-11-06 20:30:08] ⚠️ Not enough data for srs → technical_report, skipping.
+[2025-11-06 20:30:08] ================================================================================
+[2025-11-06 20:30:08] 🚀 Training model: srs → business_proposal
+[2025-11-06 20:30:08] ⚠️ Not enough data for srs → business_proposal, skipping.
+[2025-11-06 20:30:08] ================================================================================
+[2025-11-06 20:30:08] 🚀 Training model: thesis → research_paper
+[2025-11-06 20:30:08] ⚠️ Not enough data for thesis → research_paper, skipping.
+[2025-11-06 20:30:08] ================================================================================
+[2025-11-06 20:30:08] 🚀 Training model: thesis → srs
+[2025-11-06 20:30:08] ⚠️ Not enough data for thesis → srs, skipping.
+[2025-11-06 20:30:08] ================================================================================
+[2025-11-06 20:30:08] 🚀 Training model: thesis → legal_document
+[2025-11-06 20:30:08] ⚠️ Not enough data for thesis → legal_document, skipping.
+[2025-11-06 20:30:08] ================================================================================
+[2025-11-06 20:30:08] 🚀 Training model: thesis → technical_report
+[2025-11-06 20:30:08] ⚠️ Not enough data for thesis → technical_report, skipping.
+[2025-11-06 20:30:08] ================================================================================
+[2025-11-06 20:30:08] 🚀 Training model: thesis → business_proposal
+[2025-11-06 20:30:08] ⚠️ Not enough data for thesis → business_proposal, skipping.
+[2025-11-06 20:30:08] ================================================================================
+[2025-11-06 20:30:08] 🚀 Training model: legal_document → research_paper
+[2025-11-06 20:30:08] ⚠️ Not enough data for legal_document → research_paper, skipping.
+[2025-11-06 20:30:08] ================================================================================
+[2025-11-06 20:30:08] 🚀 Training model: legal_document → srs
+[2025-11-06 20:30:08] ⚠️ Not enough data for legal_document → srs, skipping.
+[2025-11-06 20:30:08] ================================================================================
+[2025-11-06 20:30:08] 🚀 Training model: legal_document → thesis
+[2025-11-06 20:30:08] ⚠️ Not enough data for legal_document → thesis, skipping.
+[2025-11-06 20:30:08] ================================================================================
+[2025-11-06 20:30:08] 🚀 Training model: legal_document → technical_report
+[2025-11-06 20:30:08] ⚠️ Not enough data for legal_document → technical_report, skipping.
+[2025-11-06 20:30:08] ================================================================================
+[2025-11-06 20:30:08] 🚀 Training model: legal_document → business_proposal
+[2025-11-06 20:30:08] ⚠️ Not enough data for legal_document → business_proposal, skipping.
+[2025-11-06 20:30:08] ================================================================================
+[2025-11-06 20:30:08] 🚀 Training model: technical_report → research_paper
+[2025-11-06 20:30:08] ⚠️ Not enough data for technical_report → research_paper, skipping.
+[2025-11-06 20:30:08] ================================================================================
+[2025-11-06 20:30:08] 🚀 Training model: technical_report → srs
+[2025-11-06 20:30:08] ⚠️ Not enough data for technical_report → srs, skipping.
+[2025-11-06 20:30:08] ================================================================================
+[2025-11-06 20:30:08] 🚀 Training model: technical_report → thesis
+[2025-11-06 20:30:08] ⚠️ Not enough data for technical_report → thesis, skipping.
+[2025-11-06 20:30:08] ================================================================================
+[2025-11-06 20:30:08] 🚀 Training model: technical_report → legal_document
+[2025-11-06 20:30:08] ⚠️ Not enough data for technical_report → legal_document, skipping.
+[2025-11-06 20:30:08] ================================================================================
+[2025-11-06 20:30:08] 🚀 Training model: technical_report → business_proposal
+[2025-11-06 20:30:08] ⚠️ Not enough data for technical_report → business_proposal, skipping.
+[2025-11-06 20:30:08] ================================================================================
+[2025-11-06 20:30:08] 🚀 Training model: business_proposal → research_paper
+[2025-11-06 20:30:08] ⚠️ Not enough data for business_proposal → research_paper, skipping.
+[2025-11-06 20:30:08] ================================================================================
+[2025-11-06 20:30:08] 🚀 Training model: business_proposal → srs
+[2025-11-06 20:30:08] ⚠️ Not enough data for business_proposal → srs, skipping.
+[2025-11-06 20:30:08] ================================================================================
+[2025-11-06 20:30:08] 🚀 Training model: business_proposal → thesis
+[2025-11-06 20:30:08] ⚠️ Not enough data for business_proposal → thesis, skipping.
+[2025-11-06 20:30:08] ================================================================================
+[2025-11-06 20:30:08] 🚀 Training model: business_proposal → legal_document
+[2025-11-06 20:30:08] ⚠️ Not enough data for business_proposal → legal_document, skipping.
+[2025-11-06 20:30:08] ================================================================================
+[2025-11-06 20:30:08] 🚀 Training model: business_proposal → technical_report
+[2025-11-06 20:30:08] ⚠️ Not enough data for business_proposal → technical_report, skipping.
+[2025-11-06 20:30:08] 
+🎉 All directional model trainings completed!
+[2025-11-06 20:30:08] ====================================================================================================
+[2025-11-06 20:35:25] ====================================================================================================
+[2025-11-06 20:35:25] 📘 DOXCERR — Automated Directional Style Trainer (Skip-if-trained)
+[2025-11-06 20:35:25] ====================================================================================================
+[2025-11-06 20:35:25] ⚠️ No .docx or .pdf found in C:\Users\jaypa\OneDrive\Desktop\docxerr\data\research_paper or its subfolders
+[2025-11-06 20:35:25] ⚠️ No .docx or .pdf found in C:\Users\jaypa\OneDrive\Desktop\docxerr\data\srs or its subfolders
+[2025-11-06 20:35:25] ⚠️ No .docx or .pdf found in C:\Users\jaypa\OneDrive\Desktop\docxerr\data\thesis or its subfolders
+[2025-11-06 20:35:25] ⚠️ No .docx or .pdf found in C:\Users\jaypa\OneDrive\Desktop\docxerr\data\legal_document or its subfolders
+[2025-11-06 20:35:25] ⚠️ No .docx or .pdf found in C:\Users\jaypa\OneDrive\Desktop\docxerr\data\technical_report or its subfolders
+[2025-11-06 20:35:25] ⚠️ No .docx or .pdf found in C:\Users\jaypa\OneDrive\Desktop\docxerr\data\business_proposal or its subfolders
+[2025-11-06 20:35:25] 
+Total pairs to process: 30
+
+[2025-11-06 20:35:25] ================================================================================
+[2025-11-06 20:35:25] 🚀 Training model: research_paper → srs
+[2025-11-06 20:35:25] ⚠️ Not enough data for research_paper → srs, skipping.
+[2025-11-06 20:35:25] ================================================================================
+[2025-11-06 20:35:25] 🚀 Training model: research_paper → thesis
+[2025-11-06 20:35:25] ⚠️ Not enough data for research_paper → thesis, skipping.
+[2025-11-06 20:35:25] ================================================================================
+[2025-11-06 20:35:25] 🚀 Training model: research_paper → legal_document
+[2025-11-06 20:35:25] ⚠️ Not enough data for research_paper → legal_document, skipping.
+[2025-11-06 20:35:25] ================================================================================
+[2025-11-06 20:35:25] 🚀 Training model: research_paper → technical_report
+[2025-11-06 20:35:25] ⚠️ Not enough data for research_paper → technical_report, skipping.
+[2025-11-06 20:35:25] ================================================================================
+[2025-11-06 20:35:25] 🚀 Training model: research_paper → business_proposal
+[2025-11-06 20:35:25] ⚠️ Not enough data for research_paper → business_proposal, skipping.
+[2025-11-06 20:35:25] ================================================================================
+[2025-11-06 20:35:25] 🚀 Training model: srs → research_paper
+[2025-11-06 20:35:25] ⚠️ Not enough data for srs → research_paper, skipping.
+[2025-11-06 20:35:25] ================================================================================
+[2025-11-06 20:35:25] 🚀 Training model: srs → thesis
+[2025-11-06 20:35:25] ⚠️ Not enough data for srs → thesis, skipping.
+[2025-11-06 20:35:25] ================================================================================
+[2025-11-06 20:35:25] 🚀 Training model: srs → legal_document
+[2025-11-06 20:35:25] ⚠️ Not enough data for srs → legal_document, skipping.
+[2025-11-06 20:35:25] ================================================================================
+[2025-11-06 20:35:25] 🚀 Training model: srs → technical_report
+[2025-11-06 20:35:25] ⚠️ Not enough data for srs → technical_report, skipping.
+[2025-11-06 20:35:25] ================================================================================
+[2025-11-06 20:35:25] 🚀 Training model: srs → business_proposal
+[2025-11-06 20:35:25] ⚠️ Not enough data for srs → business_proposal, skipping.
+[2025-11-06 20:35:25] ================================================================================
+[2025-11-06 20:35:25] 🚀 Training model: thesis → research_paper
+[2025-11-06 20:35:25] ⚠️ Not enough data for thesis → research_paper, skipping.
+[2025-11-06 20:35:25] ================================================================================
+[2025-11-06 20:35:25] 🚀 Training model: thesis → srs
+[2025-11-06 20:35:25] ⚠️ Not enough data for thesis → srs, skipping.
+[2025-11-06 20:35:25] ================================================================================
+[2025-11-06 20:35:25] 🚀 Training model: thesis → legal_document
+[2025-11-06 20:35:25] ⚠️ Not enough data for thesis → legal_document, skipping.
+[2025-11-06 20:35:25] ================================================================================
+[2025-11-06 20:35:25] 🚀 Training model: thesis → technical_report
+[2025-11-06 20:35:25] ⚠️ Not enough data for thesis → technical_report, skipping.
+[2025-11-06 20:35:25] ================================================================================
+[2025-11-06 20:35:25] 🚀 Training model: thesis → business_proposal
+[2025-11-06 20:35:25] ⚠️ Not enough data for thesis → business_proposal, skipping.
+[2025-11-06 20:35:25] ================================================================================
+[2025-11-06 20:35:25] 🚀 Training model: legal_document → research_paper
+[2025-11-06 20:35:25] ⚠️ Not enough data for legal_document → research_paper, skipping.
+[2025-11-06 20:35:25] ================================================================================
+[2025-11-06 20:35:25] 🚀 Training model: legal_document → srs
+[2025-11-06 20:35:25] ⚠️ Not enough data for legal_document → srs, skipping.
+[2025-11-06 20:35:25] ================================================================================
+[2025-11-06 20:35:25] 🚀 Training model: legal_document → thesis
+[2025-11-06 20:35:25] ⚠️ Not enough data for legal_document → thesis, skipping.
+[2025-11-06 20:35:25] ================================================================================
+[2025-11-06 20:35:25] 🚀 Training model: legal_document → technical_report
+[2025-11-06 20:35:25] ⚠️ Not enough data for legal_document → technical_report, skipping.
+[2025-11-06 20:35:25] ================================================================================
+[2025-11-06 20:35:25] 🚀 Training model: legal_document → business_proposal
+[2025-11-06 20:35:25] ⚠️ Not enough data for legal_document → business_proposal, skipping.
+[2025-11-06 20:35:25] ================================================================================
+[2025-11-06 20:35:25] 🚀 Training model: technical_report → research_paper
+[2025-11-06 20:35:25] ⚠️ Not enough data for technical_report → research_paper, skipping.
+[2025-11-06 20:35:25] ================================================================================
+[2025-11-06 20:35:25] 🚀 Training model: technical_report → srs
+[2025-11-06 20:35:25] ⚠️ Not enough data for technical_report → srs, skipping.
+[2025-11-06 20:35:25] ================================================================================
+[2025-11-06 20:35:25] 🚀 Training model: technical_report → thesis
+[2025-11-06 20:35:25] ⚠️ Not enough data for technical_report → thesis, skipping.
+[2025-11-06 20:35:25] ================================================================================
+[2025-11-06 20:35:25] 🚀 Training model: technical_report → legal_document
+[2025-11-06 20:35:25] ⚠️ Not enough data for technical_report → legal_document, skipping.
+[2025-11-06 20:35:25] ================================================================================
+[2025-11-06 20:35:25] 🚀 Training model: technical_report → business_proposal
+[2025-11-06 20:35:25] ⚠️ Not enough data for technical_report → business_proposal, skipping.
+[2025-11-06 20:35:25] ================================================================================
+[2025-11-06 20:35:25] 🚀 Training model: business_proposal → research_paper
+[2025-11-06 20:35:25] ⚠️ Not enough data for business_proposal → research_paper, skipping.
+[2025-11-06 20:35:25] ================================================================================
+[2025-11-06 20:35:25] 🚀 Training model: business_proposal → srs
+[2025-11-06 20:35:25] ⚠️ Not enough data for business_proposal → srs, skipping.
+[2025-11-06 20:35:25] ================================================================================
+[2025-11-06 20:35:25] 🚀 Training model: business_proposal → thesis
+[2025-11-06 20:35:25] ⚠️ Not enough data for business_proposal → thesis, skipping.
+[2025-11-06 20:35:25] ================================================================================
+[2025-11-06 20:35:25] 🚀 Training model: business_proposal → legal_document
+[2025-11-06 20:35:25] ⚠️ Not enough data for business_proposal → legal_document, skipping.
+[2025-11-06 20:35:25] ================================================================================
+[2025-11-06 20:35:25] 🚀 Training model: business_proposal → technical_report
+[2025-11-06 20:35:25] ⚠️ Not enough data for business_proposal → technical_report, skipping.
+[2025-11-06 20:35:25] 
+🎉 All directional model trainings completed!
+[2025-11-06 20:35:25] ====================================================================================================
+[2025-11-06 20:38:29] ====================================================================================================
+[2025-11-06 20:38:29] 📘 DOXCERR — Automated Directional Style Trainer (Skip-if-trained)
+[2025-11-06 20:38:29] ====================================================================================================
+[2025-11-06 20:38:29] ✓ Found 2 files for research_paper (including subfolders)
+[2025-11-06 20:38:29] ✓ Found 8 files for srs (including subfolders)
+[2025-11-06 20:38:29] ✓ Found 3 files for thesis (including subfolders)
+[2025-11-06 20:38:29] ✓ Found 11 files for legal_document (including subfolders)
+[2025-11-06 20:38:29] ✓ Found 7 files for technical_report (including subfolders)
+[2025-11-06 20:38:29] ✓ Found 14 files for business_proposal (including subfolders)
+[2025-11-06 20:38:29] 
+Total pairs to process: 30
+
+[2025-11-06 20:38:29] ================================================================================
+[2025-11-06 20:38:29] 🚀 Training model: research_paper → srs
+[2025-11-06 20:38:30]   ✓ Processed 2columnformatguide.pdf (PDF)
+[2025-11-06 20:38:33]   ✓ Processed mc-ieee_author_guide_interactive.pdf (PDF)
+[2025-11-06 20:38:34]   ✓ Processed 18BIT41C-U3.pdf (PDF)
+[2025-11-06 20:38:35]   ✓ Processed IC-Sample-Business-Requirements-Document-Template-11238_PDF.pdf (PDF)
+[2025-11-06 20:38:36]   ✓ Processed IEEE29148-srs_example.pdf (PDF)
+[2025-11-06 20:38:40]   ✓ Processed l4.pdf (PDF)
+[2025-11-06 20:38:42]   ✓ Processed SE_L5.pdf (PDF)
+[2025-11-06 20:38:43]   ✓ Processed software-engineering.pdf (PDF)
+[2025-11-06 20:38:45]   ✓ Processed srs-hotel-management-system-ok.pdf (PDF)
+[2025-11-06 20:38:46]   ✓ Processed SRS.pdf (PDF)
+[2025-11-06 20:38:46]    Training mode: Contrastive learning (10 documents)
+[2025-11-06 20:38:49]    Epoch 1/10 - Loss: 0.258967
+[2025-11-06 20:38:50]    Epoch 2/10 - Loss: 0.094900
+[2025-11-06 20:38:52]    Epoch 3/10 - Loss: 0.071445
+[2025-11-06 20:38:54]    Epoch 4/10 - Loss: 0.053898
+[2025-11-06 20:38:55]    Epoch 5/10 - Loss: 0.035283
+[2025-11-06 20:38:57]    Epoch 6/10 - Loss: 0.033371
+[2025-11-06 20:38:58]    Epoch 7/10 - Loss: 0.031523
+[2025-11-06 20:39:00]    Epoch 8/10 - Loss: 0.042610
+[2025-11-06 20:39:02]    Epoch 9/10 - Loss: 0.014754
+[2025-11-06 20:39:03]    Epoch 10/10 - Loss: 0.027531
+[2025-11-06 20:39:03]    Model saved: models\research_paper_to_srs.pth
+[2025-11-06 20:39:03] ✅ Finished: research_paper_to_srs
+[2025-11-06 20:39:03]    Model saved → models\research_paper_to_srs.pth
+[2025-11-06 20:39:03]    Metadata → models\research_paper_to_srs.json
+[2025-11-06 20:39:03] ================================================================================
+[2025-11-06 20:39:03] 🚀 Training model: research_paper → thesis
+[2025-11-06 20:39:04]   ✓ Processed 2columnformatguide.pdf (PDF)
+[2025-11-06 20:39:07]   ✓ Processed mc-ieee_author_guide_interactive.pdf (PDF)
+[2025-11-06 20:39:07]   ⚠️ Skipped BCA-2023-2025-04-10-2023.pdf — no content.
+[2025-11-06 20:39:11]   ✓ Processed FULLTEXT01.pdf (PDF)
+[2025-11-06 20:39:14]   ✓ Processed Thesis_Kostov_Teodor.pdf (PDF)
+[2025-11-06 20:39:14]    Training mode: Contrastive learning (4 documents)
+[2025-11-06 20:39:15]    Epoch 1/10 - Loss: 0.230385
+[2025-11-06 20:39:16]    Epoch 2/10 - Loss: 0.096004
+[2025-11-06 20:39:16]    Epoch 3/10 - Loss: 0.063279
+[2025-11-06 20:39:17]    Epoch 4/10 - Loss: 0.024797
+[2025-11-06 20:39:17]    Epoch 5/10 - Loss: 0.012731
+[2025-11-06 20:39:18]    Epoch 6/10 - Loss: 0.027367
+[2025-11-06 20:39:18]    Epoch 7/10 - Loss: 0.018666
+[2025-11-06 20:39:19]    Epoch 8/10 - Loss: 0.006753
+[2025-11-06 20:39:19]    Epoch 9/10 - Loss: 0.000000
+[2025-11-06 20:39:20]    Epoch 10/10 - Loss: 0.025396
+[2025-11-06 20:39:20]    Model saved: models\research_paper_to_thesis.pth
+[2025-11-06 20:39:20] ✅ Finished: research_paper_to_thesis
+[2025-11-06 20:39:20]    Model saved → models\research_paper_to_thesis.pth
+[2025-11-06 20:39:20]    Metadata → models\research_paper_to_thesis.json
+[2025-11-06 20:39:20] ================================================================================
+[2025-11-06 20:39:20] 🚀 Training model: research_paper → legal_document
+[2025-11-06 20:39:21]   ✓ Processed 2columnformatguide.pdf (PDF)
+[2025-11-06 20:39:24]   ✓ Processed mc-ieee_author_guide_interactive.pdf (PDF)
+[2025-11-06 20:39:24]   ✓ Processed 2024-Goods-and-Services-Contract-Template.pdf (PDF)
+[2025-11-06 20:39:25]   ✓ Processed 2025.10.01-Administrative-Policy-03-Fees-and-Payment.pdf (PDF)
+[2025-11-06 20:40:17]   ✓ Processed 29ucommagrmntshb.pdf (PDF)
+[2025-11-06 20:40:17]   ✓ Processed Construction-Contract-BunnyDoc-Sample.pdf (PDF)
+[2025-11-06 20:40:18]   ✓ Processed Construction_Agreement.pdf (PDF)
+[2025-11-06 20:40:20]   ✓ Processed P-600_20Contract_20Sample_20post_20on_20website2.pdf (PDF)
+[2025-11-06 20:40:23]   ✓ Processed refm-2014-03-br-attachment-e-sample-agreement-tcs.pdf (PDF)
+[2025-11-06 20:40:28]   ✓ Processed Sample-Discovery-Documents.pdf (PDF)
+[2025-11-06 20:40:29]   ✓ Processed sat_design_guidelines_0.pdf (PDF)
+[2025-11-06 20:40:30]   ✓ Processed services-agreement-2020-07-23.pdf (PDF)
+[2025-11-06 20:40:31]   ✓ Processed specs-exh-a-sample-agreement-136.pdf (PDF)
+[2025-11-06 20:40:31]    Training mode: Contrastive learning (13 documents)
+[2025-11-06 20:40:33]    Epoch 1/10 - Loss: 0.256535
+[2025-11-06 20:40:34]    Epoch 2/10 - Loss: 0.105526
+[2025-11-06 20:40:36]    Epoch 3/10 - Loss: 0.096182
+[2025-11-06 20:40:38]    Epoch 4/10 - Loss: 0.080358
+[2025-11-06 20:40:40]    Epoch 5/10 - Loss: 0.063475
+[2025-11-06 20:40:41]    Epoch 6/10 - Loss: 0.077604
+[2025-11-06 20:40:43]    Epoch 7/10 - Loss: 0.062585
+[2025-11-06 20:40:45]    Epoch 8/10 - Loss: 0.094051
+[2025-11-06 20:40:47]    Epoch 9/10 - Loss: 0.034774
+[2025-11-06 20:40:48]    Epoch 10/10 - Loss: 0.032472
+[2025-11-06 20:40:48]    Model saved: models\research_paper_to_legal_document.pth
+[2025-11-06 20:40:48] ✅ Finished: research_paper_to_legal_document
+[2025-11-06 20:40:48]    Model saved → models\research_paper_to_legal_document.pth
+[2025-11-06 20:40:48]    Metadata → models\research_paper_to_legal_document.json
+[2025-11-06 20:40:48] ================================================================================
+[2025-11-06 20:40:48] 🚀 Training model: research_paper → technical_report
+[2025-11-06 20:40:49]   ✓ Processed 2columnformatguide.pdf (PDF)
+[2025-11-06 20:40:52]   ✓ Processed mc-ieee_author_guide_interactive.pdf (PDF)
+[2025-11-06 20:41:05]   ✓ Processed 19930013813.pdf (PDF)
+[2025-11-06 20:41:17]   ✓ Processed Barruecopardo-MRE-JORC-Technical-Report-2023.pdf (PDF)
+[2025-11-06 20:41:17]   ✓ Processed Panimalar-UG-Project_Report-Format.pdf (PDF)
+[2025-11-06 20:41:18]   ✓ Processed Report-format-and-Guidelines.pdf (PDF)
+[2025-11-06 20:41:23]   ✓ Processed SE_Project_Report_Template.pdf (PDF)
+[2025-11-06 20:41:23]   ✓ Processed Technical-Report-Route-A-and-B-Guidance-Rebranded_1.pdf (PDF)
+[2025-11-06 20:41:26]   ✓ Processed technical_report_v5.pdf (PDF)
+[2025-11-06 20:41:26]    Training mode: Contrastive learning (9 documents)
+[2025-11-06 20:41:28]    Epoch 1/10 - Loss: 0.185232
+[2025-11-06 20:41:30]    Epoch 2/10 - Loss: 0.063326
+[2025-11-06 20:41:31]    Epoch 3/10 - Loss: 0.103420
+[2025-11-06 20:41:33]    Epoch 4/10 - Loss: 0.085417
+[2025-11-06 20:41:34]    Epoch 5/10 - Loss: 0.069329
+[2025-11-06 20:41:36]    Epoch 6/10 - Loss: 0.029949
+[2025-11-06 20:41:37]    Epoch 7/10 - Loss: 0.031463
+[2025-11-06 20:41:39]    Epoch 8/10 - Loss: 0.040330
+[2025-11-06 20:41:40]    Epoch 9/10 - Loss: 0.035046
+[2025-11-06 20:41:42]    Epoch 10/10 - Loss: 0.031079
+[2025-11-06 20:41:42]    Model saved: models\research_paper_to_technical_report.pth
+[2025-11-06 20:41:42] ✅ Finished: research_paper_to_technical_report
+[2025-11-06 20:41:42]    Model saved → models\research_paper_to_technical_report.pth
+[2025-11-06 20:41:42]    Metadata → models\research_paper_to_technical_report.json
+[2025-11-06 20:41:42] ================================================================================
+[2025-11-06 20:41:42] 🚀 Training model: research_paper → business_proposal
+[2025-11-06 20:41:43]   ✓ Processed 2columnformatguide.pdf (PDF)
+[2025-11-06 20:41:46]   ✓ Processed mc-ieee_author_guide_interactive.pdf (PDF)
+[2025-11-06 20:41:49]   ✓ Processed 31efd_I-HUB_QTF_IISER_Pune_Startups_Proposal.pdf (PDF)
+[2025-11-06 20:41:50]   ✓ Processed 65e1f0f730e8b1709306103.pdf (PDF)
+[2025-11-06 20:41:50]   ✓ Processed Application_Form_Template.pdf (PDF)
+[2025-11-06 20:41:51]   ✓ Processed Call-for-Proposal-Healthcare-Medtech.pdf (PDF)
+[2025-11-06 20:41:54]   ✓ Processed Chandigarh_UT_Report_10-06-2022.pdf (PDF)
+[2025-11-06 20:41:55]   ✓ Processed child_healthcare_grant_proposal.pdf (PDF)
+[2025-11-06 20:41:58]   ✓ Processed cyber-security-business-plan-example.pdf (PDF)
+[2025-11-06 20:41:59]   ✓ Processed example-proposals.pdf (PDF)
+[2025-11-06 20:42:03]   ✓ Processed GUIDELINES_FOR_SETTING_UP_OF_ATAL_INCUBATION_CENTRES_(AICs).pdf (PDF)
+[2025-11-06 20:42:04]   ✓ Processed IQTI-Proposal-for-CSR-1.1.pdf (PDF)
+[2025-11-06 20:42:06]   ✓ Processed Maharashtra_Report_26072020.pdf (PDF)
+[2025-11-06 20:42:07]   ✓ Processed NIRN-CIP-Implementation-Plan-Template-and-Examples-fillable-v1.pdf (PDF)
+[2025-11-06 20:42:08]   ✓ Processed proof_resources_grant1.pdf (PDF)
+[2025-11-06 20:42:08]   ✓ Processed StandardOperatingProcedureforReleaseofGrantstoSanctionedIncubators(Draft)-BvGBQg2e.pdf (PDF)
+[2025-11-06 20:42:08]    Training mode: Contrastive learning (16 documents)
+[2025-11-06 20:42:11]    Epoch 1/10 - Loss: 0.250700
+[2025-11-06 20:42:13]    Epoch 2/10 - Loss: 0.124655
+[2025-11-06 20:42:16]    Epoch 3/10 - Loss: 0.064517
+[2025-11-06 20:42:18]    Epoch 4/10 - Loss: 0.072147
+[2025-11-06 20:42:21]    Epoch 5/10 - Loss: 0.079047
+[2025-11-06 20:42:24]    Epoch 6/10 - Loss: 0.040932
+[2025-11-06 20:42:27]    Epoch 7/10 - Loss: 0.020016
+[2025-11-06 20:42:29]    Epoch 8/10 - Loss: 0.047512
+[2025-11-06 20:42:32]    Epoch 9/10 - Loss: 0.018035
+[2025-11-06 20:42:34]    Epoch 10/10 - Loss: 0.046932
+[2025-11-06 20:42:34]    Model saved: models\research_paper_to_business_proposal.pth
+[2025-11-06 20:42:34] ✅ Finished: research_paper_to_business_proposal
+[2025-11-06 20:42:34]    Model saved → models\research_paper_to_business_proposal.pth
+[2025-11-06 20:42:34]    Metadata → models\research_paper_to_business_proposal.json
+[2025-11-06 20:42:34] ================================================================================
+[2025-11-06 20:42:34] 🚀 Training model: srs → research_paper
+[2025-11-06 20:42:36]   ✓ Processed 18BIT41C-U3.pdf (PDF)
+[2025-11-06 20:42:37]   ✓ Processed IC-Sample-Business-Requirements-Document-Template-11238_PDF.pdf (PDF)
+[2025-11-06 20:42:38]   ✓ Processed IEEE29148-srs_example.pdf (PDF)
+[2025-11-06 20:42:42]   ✓ Processed l4.pdf (PDF)
+[2025-11-06 20:42:44]   ✓ Processed SE_L5.pdf (PDF)
+[2025-11-06 20:42:45]   ✓ Processed software-engineering.pdf (PDF)
+[2025-11-06 20:42:47]   ✓ Processed srs-hotel-management-system-ok.pdf (PDF)
+[2025-11-06 20:42:48]   ✓ Processed SRS.pdf (PDF)
+[2025-11-06 20:42:49]   ✓ Processed 2columnformatguide.pdf (PDF)
+[2025-11-06 20:42:52]   ✓ Processed mc-ieee_author_guide_interactive.pdf (PDF)
+[2025-11-06 20:42:52]    Training mode: Contrastive learning (10 documents)
+[2025-11-06 20:42:53]    Epoch 1/10 - Loss: 0.277525
+[2025-11-06 20:42:55]    Epoch 2/10 - Loss: 0.097580
+[2025-11-06 20:42:57]    Epoch 3/10 - Loss: 0.085972
+[2025-11-06 20:42:58]    Epoch 4/10 - Loss: 0.072449
+[2025-11-06 20:43:00]    Epoch 5/10 - Loss: 0.032429
+[2025-11-06 20:43:02]    Epoch 6/10 - Loss: 0.028432
+[2025-11-06 20:43:03]    Epoch 7/10 - Loss: 0.047713
+[2025-11-06 20:43:05]    Epoch 8/10 - Loss: 0.027363
+[2025-11-06 20:43:07]    Epoch 9/10 - Loss: 0.040768
+[2025-11-06 20:43:08]    Epoch 10/10 - Loss: 0.017259
+[2025-11-06 20:43:08]    Model saved: models\srs_to_research_paper.pth
+[2025-11-06 20:43:08] ✅ Finished: srs_to_research_paper
+[2025-11-06 20:43:08]    Model saved → models\srs_to_research_paper.pth
+[2025-11-06 20:43:08]    Metadata → models\srs_to_research_paper.json
+[2025-11-06 20:43:08] ================================================================================
+[2025-11-06 20:43:08] 🚀 Training model: srs → thesis
+[2025-11-06 20:43:10]   ✓ Processed 18BIT41C-U3.pdf (PDF)
+[2025-11-06 20:43:11]   ✓ Processed IC-Sample-Business-Requirements-Document-Template-11238_PDF.pdf (PDF)
+[2025-11-06 20:43:12]   ✓ Processed IEEE29148-srs_example.pdf (PDF)
+[2025-11-06 20:43:16]   ✓ Processed l4.pdf (PDF)
+[2025-11-06 20:43:18]   ✓ Processed SE_L5.pdf (PDF)
+[2025-11-06 20:43:19]   ✓ Processed software-engineering.pdf (PDF)
+[2025-11-06 20:43:21]   ✓ Processed srs-hotel-management-system-ok.pdf (PDF)
+[2025-11-06 20:43:22]   ✓ Processed SRS.pdf (PDF)
+[2025-11-06 20:43:22]   ⚠️ Skipped BCA-2023-2025-04-10-2023.pdf — no content.
+[2025-11-06 20:43:26]   ✓ Processed FULLTEXT01.pdf (PDF)
+[2025-11-06 20:43:30]   ✓ Processed Thesis_Kostov_Teodor.pdf (PDF)
+[2025-11-06 20:43:30]    Training mode: Contrastive learning (10 documents)
+[2025-11-06 20:43:32]    Epoch 1/10 - Loss: 0.348396
+[2025-11-06 20:43:33]    Epoch 2/10 - Loss: 0.182604
+[2025-11-06 20:43:35]    Epoch 3/10 - Loss: 0.074544
+[2025-11-06 20:43:37]    Epoch 4/10 - Loss: 0.063334
+[2025-11-06 20:43:38]    Epoch 5/10 - Loss: 0.055295
+[2025-11-06 20:43:40]    Epoch 6/10 - Loss: 0.046855
+[2025-11-06 20:43:42]    Epoch 7/10 - Loss: 0.064373
+[2025-11-06 20:43:44]    Epoch 8/10 - Loss: 0.057520
+[2025-11-06 20:43:45]    Epoch 9/10 - Loss: 0.028011
+[2025-11-06 20:43:47]    Epoch 10/10 - Loss: 0.027068
+[2025-11-06 20:43:47]    Model saved: models\srs_to_thesis.pth
+[2025-11-06 20:43:47] ✅ Finished: srs_to_thesis
+[2025-11-06 20:43:47]    Model saved → models\srs_to_thesis.pth
+[2025-11-06 20:43:47]    Metadata → models\srs_to_thesis.json
+[2025-11-06 20:43:47] ================================================================================
+[2025-11-06 20:43:47] 🚀 Training model: srs → legal_document
+[2025-11-06 20:43:49]   ✓ Processed 18BIT41C-U3.pdf (PDF)
+[2025-11-06 20:43:50]   ✓ Processed IC-Sample-Business-Requirements-Document-Template-11238_PDF.pdf (PDF)
+[2025-11-06 20:43:51]   ✓ Processed IEEE29148-srs_example.pdf (PDF)
+[2025-11-06 20:43:54]   ✓ Processed l4.pdf (PDF)
+[2025-11-06 20:43:57]   ✓ Processed SE_L5.pdf (PDF)
+[2025-11-06 20:43:58]   ✓ Processed software-engineering.pdf (PDF)
+[2025-11-06 20:43:59]   ✓ Processed srs-hotel-management-system-ok.pdf (PDF)
+[2025-11-06 20:44:00]   ✓ Processed SRS.pdf (PDF)
+[2025-11-06 20:44:01]   ✓ Processed 2024-Goods-and-Services-Contract-Template.pdf (PDF)
+[2025-11-06 20:44:02]   ✓ Processed 2025.10.01-Administrative-Policy-03-Fees-and-Payment.pdf (PDF)
+[2025-11-06 20:44:55]   ✓ Processed 29ucommagrmntshb.pdf (PDF)
+[2025-11-06 20:44:56]   ✓ Processed Construction-Contract-BunnyDoc-Sample.pdf (PDF)
+[2025-11-06 20:44:57]   ✓ Processed Construction_Agreement.pdf (PDF)
+[2025-11-06 20:44:59]   ✓ Processed P-600_20Contract_20Sample_20post_20on_20website2.pdf (PDF)
+[2025-11-06 20:45:01]   ✓ Processed refm-2014-03-br-attachment-e-sample-agreement-tcs.pdf (PDF)
+[2025-11-06 20:45:06]   ✓ Processed Sample-Discovery-Documents.pdf (PDF)
+[2025-11-06 20:45:07]   ✓ Processed sat_design_guidelines_0.pdf (PDF)
+[2025-11-06 20:45:08]   ✓ Processed services-agreement-2020-07-23.pdf (PDF)
+[2025-11-06 20:45:09]   ✓ Processed specs-exh-a-sample-agreement-136.pdf (PDF)
+[2025-11-06 20:45:09]    Training mode: Contrastive learning (19 documents)
+[2025-11-06 20:45:11]    Epoch 1/10 - Loss: 0.212104
+[2025-11-06 20:45:14]    Epoch 2/10 - Loss: 0.090174
+[2025-11-06 20:45:17]    Epoch 3/10 - Loss: 0.054594
+[2025-11-06 20:45:19]    Epoch 4/10 - Loss: 0.030962
+[2025-11-06 20:45:22]    Epoch 5/10 - Loss: 0.047927
+[2025-11-06 20:45:25]    Epoch 6/10 - Loss: 0.030053
+[2025-11-06 20:45:28]    Epoch 7/10 - Loss: 0.032644
+[2025-11-06 20:45:31]    Epoch 8/10 - Loss: 0.023422
+[2025-11-06 20:45:34]    Epoch 9/10 - Loss: 0.008576
+[2025-11-06 20:45:36]    Epoch 10/10 - Loss: 0.011036
+[2025-11-06 20:45:36]    Model saved: models\srs_to_legal_document.pth
+[2025-11-06 20:45:36] ✅ Finished: srs_to_legal_document
+[2025-11-06 20:45:36]    Model saved → models\srs_to_legal_document.pth
+[2025-11-06 20:45:36]    Metadata → models\srs_to_legal_document.json
+[2025-11-06 20:45:36] ================================================================================
+[2025-11-06 20:45:36] 🚀 Training model: srs → technical_report
+[2025-11-06 20:45:38]   ✓ Processed 18BIT41C-U3.pdf (PDF)
+[2025-11-06 20:45:39]   ✓ Processed IC-Sample-Business-Requirements-Document-Template-11238_PDF.pdf (PDF)
+[2025-11-06 20:45:40]   ✓ Processed IEEE29148-srs_example.pdf (PDF)
+[2025-11-06 20:45:43]   ✓ Processed l4.pdf (PDF)
+[2025-11-06 20:45:46]   ✓ Processed SE_L5.pdf (PDF)
+[2025-11-06 20:45:47]   ✓ Processed software-engineering.pdf (PDF)
+[2025-11-06 20:45:48]   ✓ Processed srs-hotel-management-system-ok.pdf (PDF)
+[2025-11-06 20:45:49]   ✓ Processed SRS.pdf (PDF)
+[2025-11-06 20:46:02]   ✓ Processed 19930013813.pdf (PDF)
+[2025-11-06 20:46:14]   ✓ Processed Barruecopardo-MRE-JORC-Technical-Report-2023.pdf (PDF)
+[2025-11-06 20:46:14]   ✓ Processed Panimalar-UG-Project_Report-Format.pdf (PDF)
+[2025-11-06 20:46:15]   ✓ Processed Report-format-and-Guidelines.pdf (PDF)
+[2025-11-06 20:46:19]   ✓ Processed SE_Project_Report_Template.pdf (PDF)
+[2025-11-06 20:46:20]   ✓ Processed Technical-Report-Route-A-and-B-Guidance-Rebranded_1.pdf (PDF)
+[2025-11-06 20:46:22]   ✓ Processed technical_report_v5.pdf (PDF)
+[2025-11-06 20:46:22]    Training mode: Contrastive learning (15 documents)
+[2025-11-06 20:46:25]    Epoch 1/10 - Loss: 0.209060
+[2025-11-06 20:46:27]    Epoch 2/10 - Loss: 0.087029
+[2025-11-06 20:46:29]    Epoch 3/10 - Loss: 0.076243
+[2025-11-06 20:46:31]    Epoch 4/10 - Loss: 0.046507
+[2025-11-06 20:46:33]    Epoch 5/10 - Loss: 0.039036
+[2025-11-06 20:46:35]    Epoch 6/10 - Loss: 0.011886
+[2025-11-06 20:46:37]    Epoch 7/10 - Loss: 0.031033
+[2025-11-06 20:46:39]    Epoch 8/10 - Loss: 0.015974
+[2025-11-06 20:46:41]    Epoch 9/10 - Loss: 0.010417
+[2025-11-06 20:46:43]    Epoch 10/10 - Loss: 0.020640
+[2025-11-06 20:46:43]    Model saved: models\srs_to_technical_report.pth
+[2025-11-06 20:46:43] ✅ Finished: srs_to_technical_report
+[2025-11-06 20:46:43]    Model saved → models\srs_to_technical_report.pth
+[2025-11-06 20:46:43]    Metadata → models\srs_to_technical_report.json
+[2025-11-06 20:46:43] ================================================================================
+[2025-11-06 20:46:43] 🚀 Training model: srs → business_proposal
+[2025-11-06 20:46:45]   ✓ Processed 18BIT41C-U3.pdf (PDF)
+[2025-11-06 20:46:46]   ✓ Processed IC-Sample-Business-Requirements-Document-Template-11238_PDF.pdf (PDF)
+[2025-11-06 20:46:47]   ✓ Processed IEEE29148-srs_example.pdf (PDF)
+[2025-11-06 20:46:50]   ✓ Processed l4.pdf (PDF)
+[2025-11-06 20:46:53]   ✓ Processed SE_L5.pdf (PDF)
+[2025-11-06 20:46:54]   ✓ Processed software-engineering.pdf (PDF)
+[2025-11-06 20:46:55]   ✓ Processed srs-hotel-management-system-ok.pdf (PDF)
+[2025-11-06 20:46:56]   ✓ Processed SRS.pdf (PDF)
+[2025-11-06 20:46:59]   ✓ Processed 31efd_I-HUB_QTF_IISER_Pune_Startups_Proposal.pdf (PDF)
+[2025-11-06 20:47:00]   ✓ Processed 65e1f0f730e8b1709306103.pdf (PDF)
+[2025-11-06 20:47:01]   ✓ Processed Application_Form_Template.pdf (PDF)
+[2025-11-06 20:47:01]   ✓ Processed Call-for-Proposal-Healthcare-Medtech.pdf (PDF)
+[2025-11-06 20:47:05]   ✓ Processed Chandigarh_UT_Report_10-06-2022.pdf (PDF)
+[2025-11-06 20:47:06]   ✓ Processed child_healthcare_grant_proposal.pdf (PDF)
+[2025-11-06 20:47:08]   ✓ Processed cyber-security-business-plan-example.pdf (PDF)
+[2025-11-06 20:47:09]   ✓ Processed example-proposals.pdf (PDF)
+[2025-11-06 20:47:13]   ✓ Processed GUIDELINES_FOR_SETTING_UP_OF_ATAL_INCUBATION_CENTRES_(AICs).pdf (PDF)
+[2025-11-06 20:47:14]   ✓ Processed IQTI-Proposal-for-CSR-1.1.pdf (PDF)
+[2025-11-06 20:47:16]   ✓ Processed Maharashtra_Report_26072020.pdf (PDF)
+[2025-11-06 20:47:17]   ✓ Processed NIRN-CIP-Implementation-Plan-Template-and-Examples-fillable-v1.pdf (PDF)
+[2025-11-06 20:47:17]   ✓ Processed proof_resources_grant1.pdf (PDF)
+[2025-11-06 20:47:18]   ✓ Processed StandardOperatingProcedureforReleaseofGrantstoSanctionedIncubators(Draft)-BvGBQg2e.pdf (PDF)
+[2025-11-06 20:47:18]    Training mode: Contrastive learning (22 documents)
+[2025-11-06 20:47:22]    Epoch 1/10 - Loss: 0.215228
+[2025-11-06 20:47:26]    Epoch 2/10 - Loss: 0.091597
+[2025-11-06 20:47:29]    Epoch 3/10 - Loss: 0.083290
+[2025-11-06 20:47:33]    Epoch 4/10 - Loss: 0.083797
+[2025-11-06 20:47:36]    Epoch 5/10 - Loss: 0.019769
+[2025-11-06 20:47:39]    Epoch 6/10 - Loss: 0.020529
+[2025-11-06 20:47:42]    Epoch 7/10 - Loss: 0.008741
+[2025-11-06 20:47:45]    Epoch 8/10 - Loss: 0.020150
+[2025-11-06 20:47:48]    Epoch 9/10 - Loss: 0.021887
+[2025-11-06 20:47:51]    Epoch 10/10 - Loss: 0.003042
+[2025-11-06 20:47:51]    Model saved: models\srs_to_business_proposal.pth
+[2025-11-06 20:47:51] ✅ Finished: srs_to_business_proposal
+[2025-11-06 20:47:51]    Model saved → models\srs_to_business_proposal.pth
+[2025-11-06 20:47:51]    Metadata → models\srs_to_business_proposal.json
+[2025-11-06 20:47:51] ================================================================================
+[2025-11-06 20:47:51] 🚀 Training model: thesis → research_paper
+[2025-11-06 20:47:51]   ⚠️ Skipped BCA-2023-2025-04-10-2023.pdf — no content.
+[2025-11-06 20:47:55]   ✓ Processed FULLTEXT01.pdf (PDF)
+[2025-11-06 20:47:59]   ✓ Processed Thesis_Kostov_Teodor.pdf (PDF)
+[2025-11-06 20:47:59]   ✓ Processed 2columnformatguide.pdf (PDF)
+[2025-11-06 20:48:02]   ✓ Processed mc-ieee_author_guide_interactive.pdf (PDF)
+[2025-11-06 20:48:02]    Training mode: Contrastive learning (4 documents)
+[2025-11-06 20:48:03]    Epoch 1/10 - Loss: 0.189324
+[2025-11-06 20:48:03]    Epoch 2/10 - Loss: 0.074657
+[2025-11-06 20:48:04]    Epoch 3/10 - Loss: 0.054569
+[2025-11-06 20:48:04]    Epoch 4/10 - Loss: 0.050100
+[2025-11-06 20:48:05]    Epoch 5/10 - Loss: 0.054378
+[2025-11-06 20:48:05]    Epoch 6/10 - Loss: 0.072124
+[2025-11-06 20:48:06]    Epoch 7/10 - Loss: 0.035565
+[2025-11-06 20:48:07]    Epoch 8/10 - Loss: 0.030321
+[2025-11-06 20:48:07]    Epoch 9/10 - Loss: 0.034113
+[2025-11-06 20:48:08]    Epoch 10/10 - Loss: 0.031153
+[2025-11-06 20:48:08]    Model saved: models\thesis_to_research_paper.pth
+[2025-11-06 20:48:08] ✅ Finished: thesis_to_research_paper
+[2025-11-06 20:48:08]    Model saved → models\thesis_to_research_paper.pth
+[2025-11-06 20:48:08]    Metadata → models\thesis_to_research_paper.json
+[2025-11-06 20:48:08] ================================================================================
+[2025-11-06 20:48:08] 🚀 Training model: thesis → srs
+[2025-11-06 20:48:08]   ⚠️ Skipped BCA-2023-2025-04-10-2023.pdf — no content.
+[2025-11-06 20:48:12]   ✓ Processed FULLTEXT01.pdf (PDF)
+[2025-11-06 20:48:16]   ✓ Processed Thesis_Kostov_Teodor.pdf (PDF)
+[2025-11-06 20:48:17]   ✓ Processed 18BIT41C-U3.pdf (PDF)
+[2025-11-06 20:48:18]   ✓ Processed IC-Sample-Business-Requirements-Document-Template-11238_PDF.pdf (PDF)
+[2025-11-06 20:48:19]   ✓ Processed IEEE29148-srs_example.pdf (PDF)
+[2025-11-06 20:48:23]   ✓ Processed l4.pdf (PDF)
+[2025-11-06 20:48:26]   ✓ Processed SE_L5.pdf (PDF)
+[2025-11-06 20:48:27]   ✓ Processed software-engineering.pdf (PDF)
+[2025-11-06 20:48:28]   ✓ Processed srs-hotel-management-system-ok.pdf (PDF)
+[2025-11-06 20:48:29]   ✓ Processed SRS.pdf (PDF)
+[2025-11-06 20:48:29]    Training mode: Contrastive learning (10 documents)
+[2025-11-06 20:48:31]    Epoch 1/10 - Loss: 0.320066
+[2025-11-06 20:48:32]    Epoch 2/10 - Loss: 0.144991
+[2025-11-06 20:48:34]    Epoch 3/10 - Loss: 0.084565
+[2025-11-06 20:48:35]    Epoch 4/10 - Loss: 0.071823
+[2025-11-06 20:48:36]    Epoch 5/10 - Loss: 0.075219
+[2025-11-06 20:48:38]    Epoch 6/10 - Loss: 0.038073
+[2025-11-06 20:48:40]    Epoch 7/10 - Loss: 0.056516
+[2025-11-06 20:48:41]    Epoch 8/10 - Loss: 0.019607
+[2025-11-06 20:48:43]    Epoch 9/10 - Loss: 0.036672
+[2025-11-06 20:48:44]    Epoch 10/10 - Loss: 0.018600
+[2025-11-06 20:48:44]    Model saved: models\thesis_to_srs.pth
+[2025-11-06 20:48:44] ✅ Finished: thesis_to_srs
+[2025-11-06 20:48:44]    Model saved → models\thesis_to_srs.pth
+[2025-11-06 20:48:44]    Metadata → models\thesis_to_srs.json
+[2025-11-06 20:48:44] ================================================================================
+[2025-11-06 20:48:44] 🚀 Training model: thesis → legal_document
+[2025-11-06 20:48:44]   ⚠️ Skipped BCA-2023-2025-04-10-2023.pdf — no content.
+[2025-11-06 20:48:49]   ✓ Processed FULLTEXT01.pdf (PDF)
+[2025-11-06 20:48:54]   ✓ Processed Thesis_Kostov_Teodor.pdf (PDF)
+[2025-11-06 20:48:54]   ✓ Processed 2024-Goods-and-Services-Contract-Template.pdf (PDF)
+[2025-11-06 20:48:55]   ✓ Processed 2025.10.01-Administrative-Policy-03-Fees-and-Payment.pdf (PDF)
+[2025-11-06 20:49:58]   ✓ Processed 29ucommagrmntshb.pdf (PDF)
+[2025-11-06 20:49:59]   ✓ Processed Construction-Contract-BunnyDoc-Sample.pdf (PDF)
+[2025-11-06 20:50:00]   ✓ Processed Construction_Agreement.pdf (PDF)
+[2025-11-06 20:50:02]   ✓ Processed P-600_20Contract_20Sample_20post_20on_20website2.pdf (PDF)
+[2025-11-06 20:50:05]   ✓ Processed refm-2014-03-br-attachment-e-sample-agreement-tcs.pdf (PDF)
+[2025-11-06 20:50:10]   ✓ Processed Sample-Discovery-Documents.pdf (PDF)
+[2025-11-06 20:50:12]   ✓ Processed sat_design_guidelines_0.pdf (PDF)
+[2025-11-06 20:50:12]   ✓ Processed services-agreement-2020-07-23.pdf (PDF)
+[2025-11-06 20:50:14]   ✓ Processed specs-exh-a-sample-agreement-136.pdf (PDF)
+[2025-11-06 20:50:14]    Training mode: Contrastive learning (13 documents)
+[2025-11-06 20:50:16]    Epoch 1/10 - Loss: 0.269181
+[2025-11-06 20:50:18]    Epoch 2/10 - Loss: 0.097797
+[2025-11-06 20:50:20]    Epoch 3/10 - Loss: 0.066496
+[2025-11-06 20:50:22]    Epoch 4/10 - Loss: 0.092522
+[2025-11-06 20:50:25]    Epoch 5/10 - Loss: 0.076983
+[2025-11-06 20:50:27]    Epoch 6/10 - Loss: 0.081052
+[2025-11-06 20:50:30]    Epoch 7/10 - Loss: 0.048612
+[2025-11-06 20:50:32]    Epoch 8/10 - Loss: 0.047446
+[2025-11-06 20:50:34]    Epoch 9/10 - Loss: 0.033359
+[2025-11-06 20:50:36]    Epoch 10/10 - Loss: 0.034670
+[2025-11-06 20:50:36]    Model saved: models\thesis_to_legal_document.pth
+[2025-11-06 20:50:36] ✅ Finished: thesis_to_legal_document
+[2025-11-06 20:50:36]    Model saved → models\thesis_to_legal_document.pth
+[2025-11-06 20:50:36]    Metadata → models\thesis_to_legal_document.json
+[2025-11-06 20:50:36] ================================================================================
+[2025-11-06 20:50:36] 🚀 Training model: thesis → technical_report
+[2025-11-06 20:50:36]   ⚠️ Skipped BCA-2023-2025-04-10-2023.pdf — no content.
+[2025-11-06 20:50:41]   ✓ Processed FULLTEXT01.pdf (PDF)
+[2025-11-06 20:50:46]   ✓ Processed Thesis_Kostov_Teodor.pdf (PDF)
+[2025-11-06 20:51:00]   ✓ Processed 19930013813.pdf (PDF)
+[2025-11-06 20:51:13]   ✓ Processed Barruecopardo-MRE-JORC-Technical-Report-2023.pdf (PDF)
+[2025-11-06 20:51:14]   ✓ Processed Panimalar-UG-Project_Report-Format.pdf (PDF)
+[2025-11-06 20:51:15]   ✓ Processed Report-format-and-Guidelines.pdf (PDF)
+[2025-11-06 20:51:20]   ✓ Processed SE_Project_Report_Template.pdf (PDF)
+[2025-11-06 20:51:20]   ✓ Processed Technical-Report-Route-A-and-B-Guidance-Rebranded_1.pdf (PDF)
+[2025-11-06 20:51:23]   ✓ Processed technical_report_v5.pdf (PDF)
+[2025-11-06 20:51:23]    Training mode: Contrastive learning (9 documents)
+[2025-11-06 20:51:25]    Epoch 1/10 - Loss: 0.301671
+[2025-11-06 20:51:27]    Epoch 2/10 - Loss: 0.140699
+[2025-11-06 20:51:28]    Epoch 3/10 - Loss: 0.081061
+[2025-11-06 20:51:29]    Epoch 4/10 - Loss: 0.069268
+[2025-11-06 20:51:31]    Epoch 5/10 - Loss: 0.029310
+[2025-11-06 20:51:33]    Epoch 6/10 - Loss: 0.054087
+[2025-11-06 20:51:34]    Epoch 7/10 - Loss: 0.035729
+[2025-11-06 20:51:35]    Epoch 8/10 - Loss: 0.019316
+[2025-11-06 20:51:37]    Epoch 9/10 - Loss: 0.021018
+[2025-11-06 20:51:38]    Epoch 10/10 - Loss: 0.037468
+[2025-11-06 20:51:38]    Model saved: models\thesis_to_technical_report.pth
+[2025-11-06 20:51:38] ✅ Finished: thesis_to_technical_report
+[2025-11-06 20:51:38]    Model saved → models\thesis_to_technical_report.pth
+[2025-11-06 20:51:38]    Metadata → models\thesis_to_technical_report.json
+[2025-11-06 20:51:38] ================================================================================
+[2025-11-06 20:51:38] 🚀 Training model: thesis → business_proposal
+[2025-11-06 20:51:38]   ⚠️ Skipped BCA-2023-2025-04-10-2023.pdf — no content.
+[2025-11-06 20:51:43]   ✓ Processed FULLTEXT01.pdf (PDF)
+[2025-11-06 20:51:47]   ✓ Processed Thesis_Kostov_Teodor.pdf (PDF)
+[2025-11-06 20:51:51]   ✓ Processed 31efd_I-HUB_QTF_IISER_Pune_Startups_Proposal.pdf (PDF)
+[2025-11-06 20:51:52]   ✓ Processed 65e1f0f730e8b1709306103.pdf (PDF)
+[2025-11-06 20:51:52]   ✓ Processed Application_Form_Template.pdf (PDF)
+[2025-11-06 20:51:53]   ✓ Processed Call-for-Proposal-Healthcare-Medtech.pdf (PDF)
+[2025-11-06 20:51:57]   ✓ Processed Chandigarh_UT_Report_10-06-2022.pdf (PDF)
+[2025-11-06 20:51:58]   ✓ Processed child_healthcare_grant_proposal.pdf (PDF)
+[2025-11-06 20:52:01]   ✓ Processed cyber-security-business-plan-example.pdf (PDF)
+[2025-11-06 20:52:02]   ✓ Processed example-proposals.pdf (PDF)
+[2025-11-06 20:52:06]   ✓ Processed GUIDELINES_FOR_SETTING_UP_OF_ATAL_INCUBATION_CENTRES_(AICs).pdf (PDF)
+[2025-11-06 20:52:07]   ✓ Processed IQTI-Proposal-for-CSR-1.1.pdf (PDF)
+[2025-11-06 20:52:09]   ✓ Processed Maharashtra_Report_26072020.pdf (PDF)
+[2025-11-06 20:52:10]   ✓ Processed NIRN-CIP-Implementation-Plan-Template-and-Examples-fillable-v1.pdf (PDF)
+[2025-11-06 20:52:11]   ✓ Processed proof_resources_grant1.pdf (PDF)
+[2025-11-06 20:52:12]   ✓ Processed StandardOperatingProcedureforReleaseofGrantstoSanctionedIncubators(Draft)-BvGBQg2e.pdf (PDF)
+[2025-11-06 20:52:12]    Training mode: Contrastive learning (16 documents)
+[2025-11-06 20:52:14]    Epoch 1/10 - Loss: 0.306368
+[2025-11-06 20:52:17]    Epoch 2/10 - Loss: 0.181331
+[2025-11-06 20:52:20]    Epoch 3/10 - Loss: 0.127323
+[2025-11-06 20:52:23]    Epoch 4/10 - Loss: 0.056548
+[2025-11-06 20:52:26]    Epoch 5/10 - Loss: 0.063939
+[2025-11-06 20:52:29]    Epoch 6/10 - Loss: 0.065475
+[2025-11-06 20:52:32]    Epoch 7/10 - Loss: 0.075599
+[2025-11-06 20:52:35]    Epoch 8/10 - Loss: 0.060359
+[2025-11-06 20:52:37]    Epoch 9/10 - Loss: 0.034903
+[2025-11-06 20:52:40]    Epoch 10/10 - Loss: 0.053418
+[2025-11-06 20:52:40]    Model saved: models\thesis_to_business_proposal.pth
+[2025-11-06 20:52:40] ✅ Finished: thesis_to_business_proposal
+[2025-11-06 20:52:40]    Model saved → models\thesis_to_business_proposal.pth
+[2025-11-06 20:52:40]    Metadata → models\thesis_to_business_proposal.json
+[2025-11-06 20:52:40] ================================================================================
+[2025-11-06 20:52:40] 🚀 Training model: legal_document → research_paper
+[2025-11-06 20:52:41]   ✓ Processed 2024-Goods-and-Services-Contract-Template.pdf (PDF)
+[2025-11-06 20:52:41]   ✓ Processed 2025.10.01-Administrative-Policy-03-Fees-and-Payment.pdf (PDF)
+[2025-11-06 20:53:38]   ✓ Processed 29ucommagrmntshb.pdf (PDF)
+[2025-11-06 20:53:38]   ✓ Processed Construction-Contract-BunnyDoc-Sample.pdf (PDF)
+[2025-11-06 20:53:39]   ✓ Processed Construction_Agreement.pdf (PDF)
+[2025-11-06 20:53:41]   ✓ Processed P-600_20Contract_20Sample_20post_20on_20website2.pdf (PDF)
+[2025-11-06 20:53:44]   ✓ Processed refm-2014-03-br-attachment-e-sample-agreement-tcs.pdf (PDF)
+[2025-11-06 20:53:49]   ✓ Processed Sample-Discovery-Documents.pdf (PDF)
+[2025-11-06 20:53:51]   ✓ Processed sat_design_guidelines_0.pdf (PDF)
+[2025-11-06 20:53:51]   ✓ Processed services-agreement-2020-07-23.pdf (PDF)
+[2025-11-06 20:53:52]   ✓ Processed specs-exh-a-sample-agreement-136.pdf (PDF)
+[2025-11-06 20:53:53]   ✓ Processed 2columnformatguide.pdf (PDF)
+[2025-11-06 20:53:56]   ✓ Processed mc-ieee_author_guide_interactive.pdf (PDF)
+[2025-11-06 20:53:56]    Training mode: Contrastive learning (13 documents)
+[2025-11-06 20:53:58]    Epoch 1/10 - Loss: 0.238268
+[2025-11-06 20:54:00]    Epoch 2/10 - Loss: 0.111763
+[2025-11-06 20:54:01]    Epoch 3/10 - Loss: 0.064631
+[2025-11-06 20:54:03]    Epoch 4/10 - Loss: 0.062118
+[2025-11-06 20:54:05]    Epoch 5/10 - Loss: 0.052247
+[2025-11-06 20:54:07]    Epoch 6/10 - Loss: 0.057577
+[2025-11-06 20:54:09]    Epoch 7/10 - Loss: 0.063168
+[2025-11-06 20:54:10]    Epoch 8/10 - Loss: 0.072659
+[2025-11-06 20:54:12]    Epoch 9/10 - Loss: 0.061549
+[2025-11-06 20:54:14]    Epoch 10/10 - Loss: 0.060201
+[2025-11-06 20:54:14]    Model saved: models\legal_document_to_research_paper.pth
+[2025-11-06 20:54:14] ✅ Finished: legal_document_to_research_paper
+[2025-11-06 20:54:14]    Model saved → models\legal_document_to_research_paper.pth
+[2025-11-06 20:54:14]    Metadata → models\legal_document_to_research_paper.json
+[2025-11-06 20:54:14] ================================================================================
+[2025-11-06 20:54:14] 🚀 Training model: legal_document → srs
+[2025-11-06 20:54:15]   ✓ Processed 2024-Goods-and-Services-Contract-Template.pdf (PDF)
+[2025-11-06 20:54:15]   ✓ Processed 2025.10.01-Administrative-Policy-03-Fees-and-Payment.pdf (PDF)
+[2025-11-06 20:57:33]   ✓ Processed 29ucommagrmntshb.pdf (PDF)
+[2025-11-06 20:57:33]   ✓ Processed Construction-Contract-BunnyDoc-Sample.pdf (PDF)
+[2025-11-06 20:57:35]   ✓ Processed Construction_Agreement.pdf (PDF)
+[2025-11-06 20:57:37]   ✓ Processed P-600_20Contract_20Sample_20post_20on_20website2.pdf (PDF)
+[2025-11-06 20:57:39]   ✓ Processed refm-2014-03-br-attachment-e-sample-agreement-tcs.pdf (PDF)
+[2025-11-06 20:57:44]   ✓ Processed Sample-Discovery-Documents.pdf (PDF)
+[2025-11-06 20:57:46]   ✓ Processed sat_design_guidelines_0.pdf (PDF)
+[2025-11-06 20:57:47]   ✓ Processed services-agreement-2020-07-23.pdf (PDF)
+[2025-11-06 20:57:48]   ✓ Processed specs-exh-a-sample-agreement-136.pdf (PDF)
+[2025-11-06 20:57:50]   ✓ Processed 18BIT41C-U3.pdf (PDF)
+[2025-11-06 20:57:51]   ✓ Processed IC-Sample-Business-Requirements-Document-Template-11238_PDF.pdf (PDF)
+[2025-11-06 20:57:51]   ✓ Processed IEEE29148-srs_example.pdf (PDF)
+[2025-11-06 20:57:56]   ✓ Processed l4.pdf (PDF)
+[2025-11-06 20:57:59]   ✓ Processed SE_L5.pdf (PDF)
+[2025-11-06 20:58:00]   ✓ Processed software-engineering.pdf (PDF)
+[2025-11-06 20:58:01]   ✓ Processed srs-hotel-management-system-ok.pdf (PDF)
+[2025-11-06 20:58:02]   ✓ Processed SRS.pdf (PDF)
+[2025-11-06 20:58:02]    Training mode: Contrastive learning (19 documents)
+[2025-11-06 20:58:05]    Epoch 1/10 - Loss: 0.190232
+[2025-11-06 20:58:08]    Epoch 2/10 - Loss: 0.123429
+[2025-11-06 20:58:10]    Epoch 3/10 - Loss: 0.103370
+[2025-11-06 20:58:13]    Epoch 4/10 - Loss: 0.046563
+[2025-11-06 20:58:15]    Epoch 5/10 - Loss: 0.061456
+[2025-11-06 20:58:18]    Epoch 6/10 - Loss: 0.021633
+[2025-11-06 20:58:20]    Epoch 7/10 - Loss: 0.023515
+[2025-11-06 20:58:23]    Epoch 8/10 - Loss: 0.028444
+[2025-11-06 20:58:26]    Epoch 9/10 - Loss: 0.023938
+[2025-11-06 20:58:29]    Epoch 10/10 - Loss: 0.018344
+[2025-11-06 20:58:29]    Model saved: models\legal_document_to_srs.pth
+[2025-11-06 20:58:29] ✅ Finished: legal_document_to_srs
+[2025-11-06 20:58:29]    Model saved → models\legal_document_to_srs.pth
+[2025-11-06 20:58:29]    Metadata → models\legal_document_to_srs.json
+[2025-11-06 20:58:29] ================================================================================
+[2025-11-06 20:58:29] 🚀 Training model: legal_document → thesis
+[2025-11-06 20:58:30]   ✓ Processed 2024-Goods-and-Services-Contract-Template.pdf (PDF)
+[2025-11-06 20:58:30]   ✓ Processed 2025.10.01-Administrative-Policy-03-Fees-and-Payment.pdf (PDF)
+[2025-11-06 20:59:28]   ✓ Processed 29ucommagrmntshb.pdf (PDF)
+[2025-11-06 20:59:28]   ✓ Processed Construction-Contract-BunnyDoc-Sample.pdf (PDF)
+[2025-11-06 20:59:29]   ✓ Processed Construction_Agreement.pdf (PDF)
+[2025-11-06 20:59:32]   ✓ Processed P-600_20Contract_20Sample_20post_20on_20website2.pdf (PDF)
+[2025-11-06 20:59:34]   ✓ Processed refm-2014-03-br-attachment-e-sample-agreement-tcs.pdf (PDF)
+[2025-11-06 20:59:39]   ✓ Processed Sample-Discovery-Documents.pdf (PDF)
+[2025-11-06 20:59:41]   ✓ Processed sat_design_guidelines_0.pdf (PDF)
+[2025-11-06 20:59:42]   ✓ Processed services-agreement-2020-07-23.pdf (PDF)
+[2025-11-06 20:59:43]   ✓ Processed specs-exh-a-sample-agreement-136.pdf (PDF)
+[2025-11-06 20:59:43]   ⚠️ Skipped BCA-2023-2025-04-10-2023.pdf — no content.
+[2025-11-06 20:59:47]   ✓ Processed FULLTEXT01.pdf (PDF)
+[2025-11-06 20:59:51]   ✓ Processed Thesis_Kostov_Teodor.pdf (PDF)
+[2025-11-06 20:59:51]    Training mode: Contrastive learning (13 documents)
+[2025-11-06 20:59:53]    Epoch 1/10 - Loss: 0.312634
+[2025-11-06 20:59:55]    Epoch 2/10 - Loss: 0.167774
+[2025-11-06 20:59:57]    Epoch 3/10 - Loss: 0.108956
+[2025-11-06 21:00:00]    Epoch 4/10 - Loss: 0.066403
+[2025-11-06 21:00:02]    Epoch 5/10 - Loss: 0.086973
+[2025-11-06 21:00:04]    Epoch 6/10 - Loss: 0.059179
+[2025-11-06 21:00:07]    Epoch 7/10 - Loss: 0.067900
+[2025-11-06 21:00:10]    Epoch 8/10 - Loss: 0.078443
+[2025-11-06 21:00:12]    Epoch 9/10 - Loss: 0.049927
+[2025-11-06 21:00:14]    Epoch 10/10 - Loss: 0.058732
+[2025-11-06 21:00:14]    Model saved: models\legal_document_to_thesis.pth
+[2025-11-06 21:00:14] ✅ Finished: legal_document_to_thesis
+[2025-11-06 21:00:14]    Model saved → models\legal_document_to_thesis.pth
+[2025-11-06 21:00:14]    Metadata → models\legal_document_to_thesis.json
+[2025-11-06 21:00:14] ================================================================================
+[2025-11-06 21:00:14] 🚀 Training model: legal_document → technical_report
+[2025-11-06 21:00:15]   ✓ Processed 2024-Goods-and-Services-Contract-Template.pdf (PDF)
+[2025-11-06 21:00:16]   ✓ Processed 2025.10.01-Administrative-Policy-03-Fees-and-Payment.pdf (PDF)
+[2025-11-06 21:01:12]   ✓ Processed 29ucommagrmntshb.pdf (PDF)
+[2025-11-06 21:01:12]   ✓ Processed Construction-Contract-BunnyDoc-Sample.pdf (PDF)
+[2025-11-06 21:01:14]   ✓ Processed Construction_Agreement.pdf (PDF)
+[2025-11-06 21:01:16]   ✓ Processed P-600_20Contract_20Sample_20post_20on_20website2.pdf (PDF)
+[2025-11-06 21:01:18]   ✓ Processed refm-2014-03-br-attachment-e-sample-agreement-tcs.pdf (PDF)
+[2025-11-06 21:01:23]   ✓ Processed Sample-Discovery-Documents.pdf (PDF)
+[2025-11-06 21:01:25]   ✓ Processed sat_design_guidelines_0.pdf (PDF)
+[2025-11-06 21:01:26]   ✓ Processed services-agreement-2020-07-23.pdf (PDF)
+[2025-11-06 21:01:27]   ✓ Processed specs-exh-a-sample-agreement-136.pdf (PDF)
+[2025-11-06 21:01:41]   ✓ Processed 19930013813.pdf (PDF)
+[2025-11-06 21:01:54]   ✓ Processed Barruecopardo-MRE-JORC-Technical-Report-2023.pdf (PDF)
+[2025-11-06 21:01:54]   ✓ Processed Panimalar-UG-Project_Report-Format.pdf (PDF)
+[2025-11-06 21:01:55]   ✓ Processed Report-format-and-Guidelines.pdf (PDF)
+[2025-11-06 21:02:00]   ✓ Processed SE_Project_Report_Template.pdf (PDF)
+[2025-11-06 21:02:01]   ✓ Processed Technical-Report-Route-A-and-B-Guidance-Rebranded_1.pdf (PDF)
+[2025-11-06 21:02:03]   ✓ Processed technical_report_v5.pdf (PDF)
+[2025-11-06 21:02:03]    Training mode: Contrastive learning (18 documents)
+[2025-11-06 21:02:06]    Epoch 1/10 - Loss: 0.219239
+[2025-11-06 21:02:10]    Epoch 2/10 - Loss: 0.080451
+[2025-11-06 21:02:13]    Epoch 3/10 - Loss: 0.046907
+[2025-11-06 21:02:16]    Epoch 4/10 - Loss: 0.027630
+[2025-11-06 21:02:20]    Epoch 5/10 - Loss: 0.020853
+[2025-11-06 21:02:23]    Epoch 6/10 - Loss: 0.034859
+[2025-11-06 21:02:26]    Epoch 7/10 - Loss: 0.014025
+[2025-11-06 21:02:28]    Epoch 8/10 - Loss: 0.014665
+[2025-11-06 21:02:31]    Epoch 9/10 - Loss: 0.013397
+[2025-11-06 21:02:34]    Epoch 10/10 - Loss: 0.022668
+[2025-11-06 21:02:34]    Model saved: models\legal_document_to_technical_report.pth
+[2025-11-06 21:02:34] ✅ Finished: legal_document_to_technical_report
+[2025-11-06 21:02:34]    Model saved → models\legal_document_to_technical_report.pth
+[2025-11-06 21:02:34]    Metadata → models\legal_document_to_technical_report.json
+[2025-11-06 21:02:34] ================================================================================
+[2025-11-06 21:02:34] 🚀 Training model: legal_document → business_proposal
+[2025-11-06 21:02:35]   ✓ Processed 2024-Goods-and-Services-Contract-Template.pdf (PDF)
+[2025-11-06 21:02:35]   ✓ Processed 2025.10.01-Administrative-Policy-03-Fees-and-Payment.pdf (PDF)
+[2025-11-06 21:03:31]   ✓ Processed 29ucommagrmntshb.pdf (PDF)
+[2025-11-06 21:03:32]   ✓ Processed Construction-Contract-BunnyDoc-Sample.pdf (PDF)
+[2025-11-06 21:03:33]   ✓ Processed Construction_Agreement.pdf (PDF)
+[2025-11-06 21:03:35]   ✓ Processed P-600_20Contract_20Sample_20post_20on_20website2.pdf (PDF)
+[2025-11-06 21:03:38]   ✓ Processed refm-2014-03-br-attachment-e-sample-agreement-tcs.pdf (PDF)
+[2025-11-06 21:03:43]   ✓ Processed Sample-Discovery-Documents.pdf (PDF)
+[2025-11-06 21:03:45]   ✓ Processed sat_design_guidelines_0.pdf (PDF)
+[2025-11-06 21:03:45]   ✓ Processed services-agreement-2020-07-23.pdf (PDF)
+[2025-11-06 21:03:46]   ✓ Processed specs-exh-a-sample-agreement-136.pdf (PDF)
+[2025-11-06 21:03:50]   ✓ Processed 31efd_I-HUB_QTF_IISER_Pune_Startups_Proposal.pdf (PDF)
+[2025-11-06 21:03:51]   ✓ Processed 65e1f0f730e8b1709306103.pdf (PDF)
+[2025-11-06 21:03:51]   ✓ Processed Application_Form_Template.pdf (PDF)
+[2025-11-06 21:03:52]   ✓ Processed Call-for-Proposal-Healthcare-Medtech.pdf (PDF)
+[2025-11-06 21:03:55]   ✓ Processed Chandigarh_UT_Report_10-06-2022.pdf (PDF)
+[2025-11-06 21:03:56]   ✓ Processed child_healthcare_grant_proposal.pdf (PDF)
+[2025-11-06 21:03:59]   ✓ Processed cyber-security-business-plan-example.pdf (PDF)
+[2025-11-06 21:04:00]   ✓ Processed example-proposals.pdf (PDF)
+[2025-11-06 21:04:05]   ✓ Processed GUIDELINES_FOR_SETTING_UP_OF_ATAL_INCUBATION_CENTRES_(AICs).pdf (PDF)
+[2025-11-06 21:04:05]   ✓ Processed IQTI-Proposal-for-CSR-1.1.pdf (PDF)
+[2025-11-06 21:04:08]   ✓ Processed Maharashtra_Report_26072020.pdf (PDF)
+[2025-11-06 21:04:09]   ✓ Processed NIRN-CIP-Implementation-Plan-Template-and-Examples-fillable-v1.pdf (PDF)
+[2025-11-06 21:04:09]   ✓ Processed proof_resources_grant1.pdf (PDF)
+[2025-11-06 21:04:10]   ✓ Processed StandardOperatingProcedureforReleaseofGrantstoSanctionedIncubators(Draft)-BvGBQg2e.pdf (PDF)
+[2025-11-06 21:04:10]    Training mode: Contrastive learning (25 documents)
+[2025-11-06 21:04:14]    Epoch 1/10 - Loss: 0.254684
+[2025-11-06 21:04:18]    Epoch 2/10 - Loss: 0.120684
+[2025-11-06 21:04:22]    Epoch 3/10 - Loss: 0.067826
+[2025-11-06 21:04:26]    Epoch 4/10 - Loss: 0.065891
+[2025-11-06 21:04:30]    Epoch 5/10 - Loss: 0.028821
+[2025-11-06 21:04:34]    Epoch 6/10 - Loss: 0.041816
+[2025-11-06 21:04:37]    Epoch 7/10 - Loss: 0.028701
+[2025-11-06 21:04:40]    Epoch 8/10 - Loss: 0.018289
+[2025-11-06 21:04:43]    Epoch 9/10 - Loss: 0.008570
+[2025-11-06 21:04:47]    Epoch 10/10 - Loss: 0.003555
+[2025-11-06 21:04:47]    Model saved: models\legal_document_to_business_proposal.pth
+[2025-11-06 21:04:47] ✅ Finished: legal_document_to_business_proposal
+[2025-11-06 21:04:47]    Model saved → models\legal_document_to_business_proposal.pth
+[2025-11-06 21:04:47]    Metadata → models\legal_document_to_business_proposal.json
+[2025-11-06 21:04:47] ================================================================================
+[2025-11-06 21:04:47] 🚀 Training model: technical_report → research_paper
+[2025-11-06 21:05:00]   ✓ Processed 19930013813.pdf (PDF)
+[2025-11-06 21:05:13]   ✓ Processed Barruecopardo-MRE-JORC-Technical-Report-2023.pdf (PDF)
+[2025-11-06 21:05:13]   ✓ Processed Panimalar-UG-Project_Report-Format.pdf (PDF)
+[2025-11-06 21:05:14]   ✓ Processed Report-format-and-Guidelines.pdf (PDF)
+[2025-11-06 21:05:19]   ✓ Processed SE_Project_Report_Template.pdf (PDF)
+[2025-11-06 21:05:19]   ✓ Processed Technical-Report-Route-A-and-B-Guidance-Rebranded_1.pdf (PDF)
+[2025-11-06 21:05:22]   ✓ Processed technical_report_v5.pdf (PDF)
+[2025-11-06 21:05:23]   ✓ Processed 2columnformatguide.pdf (PDF)
+[2025-11-06 21:05:26]   ✓ Processed mc-ieee_author_guide_interactive.pdf (PDF)
+[2025-11-06 21:05:26]    Training mode: Contrastive learning (9 documents)
+[2025-11-06 21:05:28]    Epoch 1/10 - Loss: 0.226217
+[2025-11-06 21:05:29]    Epoch 2/10 - Loss: 0.118737
+[2025-11-06 21:05:31]    Epoch 3/10 - Loss: 0.076857
+[2025-11-06 21:05:33]    Epoch 4/10 - Loss: 0.075656
+[2025-11-06 21:05:34]    Epoch 5/10 - Loss: 0.075021
+[2025-11-06 21:05:36]    Epoch 6/10 - Loss: 0.046950
+[2025-11-06 21:05:38]    Epoch 7/10 - Loss: 0.048250
+[2025-11-06 21:05:40]    Epoch 8/10 - Loss: 0.035352
+[2025-11-06 21:05:41]    Epoch 9/10 - Loss: 0.037703
+[2025-11-06 21:05:43]    Epoch 10/10 - Loss: 0.026056
+[2025-11-06 21:05:43]    Model saved: models\technical_report_to_research_paper.pth
+[2025-11-06 21:05:43] ✅ Finished: technical_report_to_research_paper
+[2025-11-06 21:05:43]    Model saved → models\technical_report_to_research_paper.pth
+[2025-11-06 21:05:43]    Metadata → models\technical_report_to_research_paper.json
+[2025-11-06 21:05:43] ================================================================================
+[2025-11-06 21:05:43] 🚀 Training model: technical_report → srs
+[2025-11-06 21:05:57]   ✓ Processed 19930013813.pdf (PDF)
+[2025-11-06 21:06:10]   ✓ Processed Barruecopardo-MRE-JORC-Technical-Report-2023.pdf (PDF)
+[2025-11-06 21:06:11]   ✓ Processed Panimalar-UG-Project_Report-Format.pdf (PDF)
+[2025-11-06 21:06:12]   ✓ Processed Report-format-and-Guidelines.pdf (PDF)
+[2025-11-06 21:06:17]   ✓ Processed SE_Project_Report_Template.pdf (PDF)
+[2025-11-06 21:06:17]   ✓ Processed Technical-Report-Route-A-and-B-Guidance-Rebranded_1.pdf (PDF)
+[2025-11-06 21:06:20]   ✓ Processed technical_report_v5.pdf (PDF)
+[2025-11-06 21:06:22]   ✓ Processed 18BIT41C-U3.pdf (PDF)
+[2025-11-06 21:06:23]   ✓ Processed IC-Sample-Business-Requirements-Document-Template-11238_PDF.pdf (PDF)
+[2025-11-06 21:06:24]   ✓ Processed IEEE29148-srs_example.pdf (PDF)
+[2025-11-06 21:06:27]   ✓ Processed l4.pdf (PDF)
+[2025-11-06 21:06:30]   ✓ Processed SE_L5.pdf (PDF)
+[2025-11-06 21:06:32]   ✓ Processed software-engineering.pdf (PDF)
+[2025-11-06 21:06:33]   ✓ Processed srs-hotel-management-system-ok.pdf (PDF)
+[2025-11-06 21:06:34]   ✓ Processed SRS.pdf (PDF)
+[2025-11-06 21:06:34]    Training mode: Contrastive learning (15 documents)
+[2025-11-06 21:06:37]    Epoch 1/10 - Loss: 0.251941
+[2025-11-06 21:06:39]    Epoch 2/10 - Loss: 0.091802
+[2025-11-06 21:06:42]    Epoch 3/10 - Loss: 0.053401
+[2025-11-06 21:06:44]    Epoch 4/10 - Loss: 0.078669
+[2025-11-06 21:06:47]    Epoch 5/10 - Loss: 0.034605
+[2025-11-06 21:06:49]    Epoch 6/10 - Loss: 0.025556
+[2025-11-06 21:06:52]    Epoch 7/10 - Loss: 0.042220
+[2025-11-06 21:06:54]    Epoch 8/10 - Loss: 0.018116
+[2025-11-06 21:06:56]    Epoch 9/10 - Loss: 0.018526
+[2025-11-06 21:06:58]    Epoch 10/10 - Loss: 0.011275
+[2025-11-06 21:06:58]    Model saved: models\technical_report_to_srs.pth
+[2025-11-06 21:06:58] ✅ Finished: technical_report_to_srs
+[2025-11-06 21:06:58]    Model saved → models\technical_report_to_srs.pth
+[2025-11-06 21:06:58]    Metadata → models\technical_report_to_srs.json
+[2025-11-06 21:06:58] ================================================================================
+[2025-11-06 21:06:58] 🚀 Training model: technical_report → thesis
+[2025-11-06 21:07:12]   ✓ Processed 19930013813.pdf (PDF)
+[2025-11-06 21:07:25]   ✓ Processed Barruecopardo-MRE-JORC-Technical-Report-2023.pdf (PDF)
+[2025-11-06 21:07:26]   ✓ Processed Panimalar-UG-Project_Report-Format.pdf (PDF)
+[2025-11-06 21:07:26]   ✓ Processed Report-format-and-Guidelines.pdf (PDF)
+[2025-11-06 21:07:31]   ✓ Processed SE_Project_Report_Template.pdf (PDF)
+[2025-11-06 21:07:32]   ✓ Processed Technical-Report-Route-A-and-B-Guidance-Rebranded_1.pdf (PDF)
+[2025-11-06 21:07:34]   ✓ Processed technical_report_v5.pdf (PDF)
+[2025-11-06 21:07:34]   ⚠️ Skipped BCA-2023-2025-04-10-2023.pdf — no content.
+[2025-11-06 21:07:38]   ✓ Processed FULLTEXT01.pdf (PDF)
+[2025-11-06 21:07:42]   ✓ Processed Thesis_Kostov_Teodor.pdf (PDF)
+[2025-11-06 21:07:42]    Training mode: Contrastive learning (9 documents)
+[2025-11-06 21:07:44]    Epoch 1/10 - Loss: 0.264320
+[2025-11-06 21:07:45]    Epoch 2/10 - Loss: 0.091220
+[2025-11-06 21:07:47]    Epoch 3/10 - Loss: 0.083417
+[2025-11-06 21:07:48]    Epoch 4/10 - Loss: 0.074103
+[2025-11-06 21:07:50]    Epoch 5/10 - Loss: 0.068891
+[2025-11-06 21:07:51]    Epoch 6/10 - Loss: 0.037110
+[2025-11-06 21:07:53]    Epoch 7/10 - Loss: 0.028148
+[2025-11-06 21:07:54]    Epoch 8/10 - Loss: 0.050010
+[2025-11-06 21:07:56]    Epoch 9/10 - Loss: 0.023676
+[2025-11-06 21:07:58]    Epoch 10/10 - Loss: 0.034070
+[2025-11-06 21:07:58]    Model saved: models\technical_report_to_thesis.pth
+[2025-11-06 21:07:58] ✅ Finished: technical_report_to_thesis
+[2025-11-06 21:07:58]    Model saved → models\technical_report_to_thesis.pth
+[2025-11-06 21:07:58]    Metadata → models\technical_report_to_thesis.json
+[2025-11-06 21:07:58] ================================================================================
+[2025-11-06 21:07:58] 🚀 Training model: technical_report → legal_document
+[2025-11-06 21:08:11]   ✓ Processed 19930013813.pdf (PDF)
+[2025-11-06 21:08:24]   ✓ Processed Barruecopardo-MRE-JORC-Technical-Report-2023.pdf (PDF)
+[2025-11-06 21:08:24]   ✓ Processed Panimalar-UG-Project_Report-Format.pdf (PDF)
+[2025-11-06 21:08:25]   ✓ Processed Report-format-and-Guidelines.pdf (PDF)
+[2025-11-06 21:08:29]   ✓ Processed SE_Project_Report_Template.pdf (PDF)
+[2025-11-06 21:08:30]   ✓ Processed Technical-Report-Route-A-and-B-Guidance-Rebranded_1.pdf (PDF)
+[2025-11-06 21:08:33]   ✓ Processed technical_report_v5.pdf (PDF)
+[2025-11-06 21:08:34]   ✓ Processed 2024-Goods-and-Services-Contract-Template.pdf (PDF)
+[2025-11-06 21:08:34]   ✓ Processed 2025.10.01-Administrative-Policy-03-Fees-and-Payment.pdf (PDF)
+[2025-11-06 21:09:31]   ✓ Processed 29ucommagrmntshb.pdf (PDF)
+[2025-11-06 21:09:32]   ✓ Processed Construction-Contract-BunnyDoc-Sample.pdf (PDF)
+[2025-11-06 21:09:33]   ✓ Processed Construction_Agreement.pdf (PDF)
+[2025-11-06 21:09:35]   ✓ Processed P-600_20Contract_20Sample_20post_20on_20website2.pdf (PDF)
+[2025-11-06 21:09:38]   ✓ Processed refm-2014-03-br-attachment-e-sample-agreement-tcs.pdf (PDF)
+[2025-11-06 21:09:43]   ✓ Processed Sample-Discovery-Documents.pdf (PDF)
+[2025-11-06 21:09:45]   ✓ Processed sat_design_guidelines_0.pdf (PDF)
+[2025-11-06 21:09:45]   ✓ Processed services-agreement-2020-07-23.pdf (PDF)
+[2025-11-06 21:09:47]   ✓ Processed specs-exh-a-sample-agreement-136.pdf (PDF)
+[2025-11-06 21:09:47]    Training mode: Contrastive learning (18 documents)
+[2025-11-06 21:09:49]    Epoch 1/10 - Loss: 0.204226
+[2025-11-06 21:09:52]    Epoch 2/10 - Loss: 0.052954
+[2025-11-06 21:09:55]    Epoch 3/10 - Loss: 0.038935
+[2025-11-06 21:09:58]    Epoch 4/10 - Loss: 0.035263
+[2025-11-06 21:10:01]    Epoch 5/10 - Loss: 0.035783
+[2025-11-06 21:10:04]    Epoch 6/10 - Loss: 0.035332
+[2025-11-06 21:10:07]    Epoch 7/10 - Loss: 0.005705
+[2025-11-06 21:10:10]    Epoch 8/10 - Loss: 0.005773
+[2025-11-06 21:10:13]    Epoch 9/10 - Loss: 0.005675
+[2025-11-06 21:10:17]    Epoch 10/10 - Loss: 0.007812
+[2025-11-06 21:10:17]    Model saved: models\technical_report_to_legal_document.pth
+[2025-11-06 21:10:17] ✅ Finished: technical_report_to_legal_document
+[2025-11-06 21:10:17]    Model saved → models\technical_report_to_legal_document.pth
+[2025-11-06 21:10:17]    Metadata → models\technical_report_to_legal_document.json
+[2025-11-06 21:10:17] ================================================================================
+[2025-11-06 21:10:17] 🚀 Training model: technical_report → business_proposal
+[2025-11-06 21:10:30]   ✓ Processed 19930013813.pdf (PDF)
+[2025-11-06 21:10:44]   ✓ Processed Barruecopardo-MRE-JORC-Technical-Report-2023.pdf (PDF)
+[2025-11-06 21:10:44]   ✓ Processed Panimalar-UG-Project_Report-Format.pdf (PDF)
+[2025-11-06 21:10:45]   ✓ Processed Report-format-and-Guidelines.pdf (PDF)
+[2025-11-06 21:10:50]   ✓ Processed SE_Project_Report_Template.pdf (PDF)
+[2025-11-06 21:10:50]   ✓ Processed Technical-Report-Route-A-and-B-Guidance-Rebranded_1.pdf (PDF)
+[2025-11-06 21:10:53]   ✓ Processed technical_report_v5.pdf (PDF)
+[2025-11-06 21:10:56]   ✓ Processed 31efd_I-HUB_QTF_IISER_Pune_Startups_Proposal.pdf (PDF)
+[2025-11-06 21:10:58]   ✓ Processed 65e1f0f730e8b1709306103.pdf (PDF)
+[2025-11-06 21:10:58]   ✓ Processed Application_Form_Template.pdf (PDF)
+[2025-11-06 21:10:59]   ✓ Processed Call-for-Proposal-Healthcare-Medtech.pdf (PDF)
+[2025-11-06 21:11:02]   ✓ Processed Chandigarh_UT_Report_10-06-2022.pdf (PDF)
+[2025-11-06 21:11:03]   ✓ Processed child_healthcare_grant_proposal.pdf (PDF)
+[2025-11-06 21:11:06]   ✓ Processed cyber-security-business-plan-example.pdf (PDF)
+[2025-11-06 21:11:07]   ✓ Processed example-proposals.pdf (PDF)
+[2025-11-06 21:11:11]   ✓ Processed GUIDELINES_FOR_SETTING_UP_OF_ATAL_INCUBATION_CENTRES_(AICs).pdf (PDF)
+[2025-11-06 21:11:12]   ✓ Processed IQTI-Proposal-for-CSR-1.1.pdf (PDF)
+[2025-11-06 21:11:14]   ✓ Processed Maharashtra_Report_26072020.pdf (PDF)
+[2025-11-06 21:11:15]   ✓ Processed NIRN-CIP-Implementation-Plan-Template-and-Examples-fillable-v1.pdf (PDF)
+[2025-11-06 21:11:16]   ✓ Processed proof_resources_grant1.pdf (PDF)
+[2025-11-06 21:11:16]   ✓ Processed StandardOperatingProcedureforReleaseofGrantstoSanctionedIncubators(Draft)-BvGBQg2e.pdf (PDF)
+[2025-11-06 21:11:16]    Training mode: Contrastive learning (21 documents)
+[2025-11-06 21:11:20]    Epoch 1/10 - Loss: 0.273152
+[2025-11-06 21:11:23]    Epoch 2/10 - Loss: 0.119362
+[2025-11-06 21:11:26]    Epoch 3/10 - Loss: 0.071899
+[2025-11-06 21:11:30]    Epoch 4/10 - Loss: 0.050381
+[2025-11-06 21:11:33]    Epoch 5/10 - Loss: 0.072909
+[2025-11-06 21:11:36]    Epoch 6/10 - Loss: 0.043161
+[2025-11-06 21:11:39]    Epoch 7/10 - Loss: 0.024665
+[2025-11-06 21:11:43]    Epoch 8/10 - Loss: 0.015044
+[2025-11-06 21:11:46]    Epoch 9/10 - Loss: 0.019946
+[2025-11-06 21:11:50]    Epoch 10/10 - Loss: 0.014336
+[2025-11-06 21:11:50]    Model saved: models\technical_report_to_business_proposal.pth
+[2025-11-06 21:11:50] ✅ Finished: technical_report_to_business_proposal
+[2025-11-06 21:11:50]    Model saved → models\technical_report_to_business_proposal.pth
+[2025-11-06 21:11:50]    Metadata → models\technical_report_to_business_proposal.json
+[2025-11-06 21:11:50] ================================================================================
+[2025-11-06 21:11:50] 🚀 Training model: business_proposal → research_paper
+[2025-11-06 21:11:53]   ✓ Processed 31efd_I-HUB_QTF_IISER_Pune_Startups_Proposal.pdf (PDF)
+[2025-11-06 21:11:55]   ✓ Processed 65e1f0f730e8b1709306103.pdf (PDF)
+[2025-11-06 21:11:55]   ✓ Processed Application_Form_Template.pdf (PDF)
+[2025-11-06 21:11:56]   ✓ Processed Call-for-Proposal-Healthcare-Medtech.pdf (PDF)
+[2025-11-06 21:11:59]   ✓ Processed Chandigarh_UT_Report_10-06-2022.pdf (PDF)
+[2025-11-06 21:12:00]   ✓ Processed child_healthcare_grant_proposal.pdf (PDF)
+[2025-11-06 21:12:04]   ✓ Processed cyber-security-business-plan-example.pdf (PDF)
+[2025-11-06 21:12:05]   ✓ Processed example-proposals.pdf (PDF)
+[2025-11-06 21:12:09]   ✓ Processed GUIDELINES_FOR_SETTING_UP_OF_ATAL_INCUBATION_CENTRES_(AICs).pdf (PDF)
+[2025-11-06 21:12:10]   ✓ Processed IQTI-Proposal-for-CSR-1.1.pdf (PDF)
+[2025-11-06 21:12:12]   ✓ Processed Maharashtra_Report_26072020.pdf (PDF)
+[2025-11-06 21:12:13]   ✓ Processed NIRN-CIP-Implementation-Plan-Template-and-Examples-fillable-v1.pdf (PDF)
+[2025-11-06 21:12:14]   ✓ Processed proof_resources_grant1.pdf (PDF)
+[2025-11-06 21:12:15]   ✓ Processed StandardOperatingProcedureforReleaseofGrantstoSanctionedIncubators(Draft)-BvGBQg2e.pdf (PDF)
+[2025-11-06 21:12:15]   ✓ Processed 2columnformatguide.pdf (PDF)
+[2025-11-06 21:12:18]   ✓ Processed mc-ieee_author_guide_interactive.pdf (PDF)
+[2025-11-06 21:12:18]    Training mode: Contrastive learning (16 documents)
+[2025-11-06 21:12:21]    Epoch 1/10 - Loss: 0.232231
+[2025-11-06 21:12:24]    Epoch 2/10 - Loss: 0.147724
+[2025-11-06 21:12:27]    Epoch 3/10 - Loss: 0.106883
+[2025-11-06 21:12:30]    Epoch 4/10 - Loss: 0.070147
+[2025-11-06 21:12:32]    Epoch 5/10 - Loss: 0.065512
+[2025-11-06 21:12:35]    Epoch 6/10 - Loss: 0.030027
+[2025-11-06 21:12:38]    Epoch 7/10 - Loss: 0.043381
+[2025-11-06 21:12:41]    Epoch 8/10 - Loss: 0.040738
+[2025-11-06 21:12:43]    Epoch 9/10 - Loss: 0.035682
+[2025-11-06 21:12:46]    Epoch 10/10 - Loss: 0.036370
+[2025-11-06 21:12:46]    Model saved: models\business_proposal_to_research_paper.pth
+[2025-11-06 21:12:46] ✅ Finished: business_proposal_to_research_paper
+[2025-11-06 21:12:46]    Model saved → models\business_proposal_to_research_paper.pth
+[2025-11-06 21:12:46]    Metadata → models\business_proposal_to_research_paper.json
+[2025-11-06 21:12:46] ================================================================================
+[2025-11-06 21:12:46] 🚀 Training model: business_proposal → srs
+[2025-11-06 21:12:49]   ✓ Processed 31efd_I-HUB_QTF_IISER_Pune_Startups_Proposal.pdf (PDF)
+[2025-11-06 21:12:50]   ✓ Processed 65e1f0f730e8b1709306103.pdf (PDF)
+[2025-11-06 21:12:51]   ✓ Processed Application_Form_Template.pdf (PDF)
+[2025-11-06 21:12:51]   ✓ Processed Call-for-Proposal-Healthcare-Medtech.pdf (PDF)
+[2025-11-06 21:12:55]   ✓ Processed Chandigarh_UT_Report_10-06-2022.pdf (PDF)
+[2025-11-06 21:12:56]   ✓ Processed child_healthcare_grant_proposal.pdf (PDF)
+[2025-11-06 21:12:59]   ✓ Processed cyber-security-business-plan-example.pdf (PDF)
+[2025-11-06 21:13:00]   ✓ Processed example-proposals.pdf (PDF)
+[2025-11-06 21:13:04]   ✓ Processed GUIDELINES_FOR_SETTING_UP_OF_ATAL_INCUBATION_CENTRES_(AICs).pdf (PDF)
+[2025-11-06 21:13:05]   ✓ Processed IQTI-Proposal-for-CSR-1.1.pdf (PDF)
+[2025-11-06 21:13:07]   ✓ Processed Maharashtra_Report_26072020.pdf (PDF)
+[2025-11-06 21:13:08]   ✓ Processed NIRN-CIP-Implementation-Plan-Template-and-Examples-fillable-v1.pdf (PDF)
+[2025-11-06 21:13:09]   ✓ Processed proof_resources_grant1.pdf (PDF)
+[2025-11-06 21:13:09]   ✓ Processed StandardOperatingProcedureforReleaseofGrantstoSanctionedIncubators(Draft)-BvGBQg2e.pdf (PDF)
+[2025-11-06 21:13:11]   ✓ Processed 18BIT41C-U3.pdf (PDF)
+[2025-11-06 21:13:12]   ✓ Processed IC-Sample-Business-Requirements-Document-Template-11238_PDF.pdf (PDF)
+[2025-11-06 21:13:13]   ✓ Processed IEEE29148-srs_example.pdf (PDF)
+[2025-11-06 21:13:17]   ✓ Processed l4.pdf (PDF)
+[2025-11-06 21:13:20]   ✓ Processed SE_L5.pdf (PDF)
+[2025-11-06 21:13:21]   ✓ Processed software-engineering.pdf (PDF)
+[2025-11-06 21:13:22]   ✓ Processed srs-hotel-management-system-ok.pdf (PDF)
+[2025-11-06 21:13:23]   ✓ Processed SRS.pdf (PDF)
+[2025-11-06 21:13:23]    Training mode: Contrastive learning (22 documents)
+[2025-11-06 21:13:26]    Epoch 1/10 - Loss: 0.221773
+[2025-11-06 21:13:30]    Epoch 2/10 - Loss: 0.132321
+[2025-11-06 21:13:33]    Epoch 3/10 - Loss: 0.085728
+[2025-11-06 21:13:37]    Epoch 4/10 - Loss: 0.067294
+[2025-11-06 21:13:41]    Epoch 5/10 - Loss: 0.056697
+[2025-11-06 21:13:44]    Epoch 6/10 - Loss: 0.056459
+[2025-11-06 21:13:48]    Epoch 7/10 - Loss: 0.028799
+[2025-11-06 21:13:52]    Epoch 8/10 - Loss: 0.022741
+[2025-11-06 21:13:55]    Epoch 9/10 - Loss: 0.024959
+[2025-11-06 21:13:59]    Epoch 10/10 - Loss: 0.025913
+[2025-11-06 21:13:59]    Model saved: models\business_proposal_to_srs.pth
+[2025-11-06 21:13:59] ✅ Finished: business_proposal_to_srs
+[2025-11-06 21:13:59]    Model saved → models\business_proposal_to_srs.pth
+[2025-11-06 21:13:59]    Metadata → models\business_proposal_to_srs.json
+[2025-11-06 21:13:59] ================================================================================
+[2025-11-06 21:13:59] 🚀 Training model: business_proposal → thesis
+[2025-11-06 21:14:02]   ✓ Processed 31efd_I-HUB_QTF_IISER_Pune_Startups_Proposal.pdf (PDF)
+[2025-11-06 21:14:03]   ✓ Processed 65e1f0f730e8b1709306103.pdf (PDF)
+[2025-11-06 21:14:04]   ✓ Processed Application_Form_Template.pdf (PDF)
+[2025-11-06 21:14:04]   ✓ Processed Call-for-Proposal-Healthcare-Medtech.pdf (PDF)
+[2025-11-06 21:14:09]   ✓ Processed Chandigarh_UT_Report_10-06-2022.pdf (PDF)
+[2025-11-06 21:14:10]   ✓ Processed child_healthcare_grant_proposal.pdf (PDF)
+[2025-11-06 21:14:14]   ✓ Processed cyber-security-business-plan-example.pdf (PDF)
+[2025-11-06 21:14:15]   ✓ Processed example-proposals.pdf (PDF)
+[2025-11-06 21:14:19]   ✓ Processed GUIDELINES_FOR_SETTING_UP_OF_ATAL_INCUBATION_CENTRES_(AICs).pdf (PDF)
+[2025-11-06 21:14:19]   ✓ Processed IQTI-Proposal-for-CSR-1.1.pdf (PDF)
+[2025-11-06 21:14:22]   ✓ Processed Maharashtra_Report_26072020.pdf (PDF)
+[2025-11-06 21:14:23]   ✓ Processed NIRN-CIP-Implementation-Plan-Template-and-Examples-fillable-v1.pdf (PDF)
+[2025-11-06 21:14:23]   ✓ Processed proof_resources_grant1.pdf (PDF)
+[2025-11-06 21:14:24]   ✓ Processed StandardOperatingProcedureforReleaseofGrantstoSanctionedIncubators(Draft)-BvGBQg2e.pdf (PDF)
+[2025-11-06 21:14:24]   ⚠️ Skipped BCA-2023-2025-04-10-2023.pdf — no content.
+[2025-11-06 21:14:28]   ✓ Processed FULLTEXT01.pdf (PDF)
+[2025-11-06 21:14:32]   ✓ Processed Thesis_Kostov_Teodor.pdf (PDF)
+[2025-11-06 21:14:32]    Training mode: Contrastive learning (16 documents)
+[2025-11-06 21:14:35]    Epoch 1/10 - Loss: 0.367731
+[2025-11-06 21:14:37]    Epoch 2/10 - Loss: 0.196950
+[2025-11-06 21:14:39]    Epoch 3/10 - Loss: 0.112120
+[2025-11-06 21:14:41]    Epoch 4/10 - Loss: 0.096572
+[2025-11-06 21:14:43]    Epoch 5/10 - Loss: 0.088391
+[2025-11-06 21:14:46]    Epoch 6/10 - Loss: 0.054401
+[2025-11-06 21:14:48]    Epoch 7/10 - Loss: 0.069685
+[2025-11-06 21:14:51]    Epoch 8/10 - Loss: 0.037037
+[2025-11-06 21:14:53]    Epoch 9/10 - Loss: 0.038313
+[2025-11-06 21:14:55]    Epoch 10/10 - Loss: 0.040323
+[2025-11-06 21:14:55]    Model saved: models\business_proposal_to_thesis.pth
+[2025-11-06 21:14:56] ✅ Finished: business_proposal_to_thesis
+[2025-11-06 21:14:56]    Model saved → models\business_proposal_to_thesis.pth
+[2025-11-06 21:14:56]    Metadata → models\business_proposal_to_thesis.json
+[2025-11-06 21:14:56] ================================================================================
+[2025-11-06 21:14:56] 🚀 Training model: business_proposal → legal_document
+[2025-11-06 21:14:59]   ✓ Processed 31efd_I-HUB_QTF_IISER_Pune_Startups_Proposal.pdf (PDF)
+[2025-11-06 21:15:00]   ✓ Processed 65e1f0f730e8b1709306103.pdf (PDF)
+[2025-11-06 21:15:00]   ✓ Processed Application_Form_Template.pdf (PDF)
+[2025-11-06 21:15:01]   ✓ Processed Call-for-Proposal-Healthcare-Medtech.pdf (PDF)
+[2025-11-06 21:15:04]   ✓ Processed Chandigarh_UT_Report_10-06-2022.pdf (PDF)
+[2025-11-06 21:15:05]   ✓ Processed child_healthcare_grant_proposal.pdf (PDF)
+[2025-11-06 21:15:08]   ✓ Processed cyber-security-business-plan-example.pdf (PDF)
+[2025-11-06 21:15:09]   ✓ Processed example-proposals.pdf (PDF)
+[2025-11-06 21:15:13]   ✓ Processed GUIDELINES_FOR_SETTING_UP_OF_ATAL_INCUBATION_CENTRES_(AICs).pdf (PDF)
+[2025-11-06 21:15:14]   ✓ Processed IQTI-Proposal-for-CSR-1.1.pdf (PDF)
+[2025-11-06 21:15:16]   ✓ Processed Maharashtra_Report_26072020.pdf (PDF)
+[2025-11-06 21:15:17]   ✓ Processed NIRN-CIP-Implementation-Plan-Template-and-Examples-fillable-v1.pdf (PDF)
+[2025-11-06 21:15:18]   ✓ Processed proof_resources_grant1.pdf (PDF)
+[2025-11-06 21:15:18]   ✓ Processed StandardOperatingProcedureforReleaseofGrantstoSanctionedIncubators(Draft)-BvGBQg2e.pdf (PDF)
+[2025-11-06 21:15:19]   ✓ Processed 2024-Goods-and-Services-Contract-Template.pdf (PDF)
+[2025-11-06 21:15:20]   ✓ Processed 2025.10.01-Administrative-Policy-03-Fees-and-Payment.pdf (PDF)
+[2025-11-06 21:16:15]   ✓ Processed 29ucommagrmntshb.pdf (PDF)
+[2025-11-06 21:16:15]   ✓ Processed Construction-Contract-BunnyDoc-Sample.pdf (PDF)
+[2025-11-06 21:16:16]   ✓ Processed Construction_Agreement.pdf (PDF)
+[2025-11-06 21:16:19]   ✓ Processed P-600_20Contract_20Sample_20post_20on_20website2.pdf (PDF)
+[2025-11-06 21:16:21]   ✓ Processed refm-2014-03-br-attachment-e-sample-agreement-tcs.pdf (PDF)
+[2025-11-06 21:16:26]   ✓ Processed Sample-Discovery-Documents.pdf (PDF)
+[2025-11-06 21:16:28]   ✓ Processed sat_design_guidelines_0.pdf (PDF)
+[2025-11-06 21:16:29]   ✓ Processed services-agreement-2020-07-23.pdf (PDF)
+[2025-11-06 21:16:30]   ✓ Processed specs-exh-a-sample-agreement-136.pdf (PDF)
+[2025-11-06 21:16:30]    Training mode: Contrastive learning (25 documents)
+[2025-11-06 21:16:34]    Epoch 1/10 - Loss: 0.230582
+[2025-11-06 21:16:37]    Epoch 2/10 - Loss: 0.101176
+[2025-11-06 21:16:41]    Epoch 3/10 - Loss: 0.083086
+[2025-11-06 21:16:44]    Epoch 4/10 - Loss: 0.030768
+[2025-11-06 21:16:48]    Epoch 5/10 - Loss: 0.047858
+[2025-11-06 21:16:52]    Epoch 6/10 - Loss: 0.037740
+[2025-11-06 21:16:55]    Epoch 7/10 - Loss: 0.012898
+[2025-11-06 21:16:59]    Epoch 8/10 - Loss: 0.020602
+[2025-11-06 21:17:02]    Epoch 9/10 - Loss: 0.006715
+[2025-11-06 21:17:06]    Epoch 10/10 - Loss: 0.006052
+[2025-11-06 21:17:06]    Model saved: models\business_proposal_to_legal_document.pth
+[2025-11-06 21:17:06] ✅ Finished: business_proposal_to_legal_document
+[2025-11-06 21:17:06]    Model saved → models\business_proposal_to_legal_document.pth
+[2025-11-06 21:17:06]    Metadata → models\business_proposal_to_legal_document.json
+[2025-11-06 21:17:06] ================================================================================
+[2025-11-06 21:17:06] 🚀 Training model: business_proposal → technical_report
+[2025-11-06 21:17:09]   ✓ Processed 31efd_I-HUB_QTF_IISER_Pune_Startups_Proposal.pdf (PDF)
+[2025-11-06 21:17:10]   ✓ Processed 65e1f0f730e8b1709306103.pdf (PDF)
+[2025-11-06 21:17:11]   ✓ Processed Application_Form_Template.pdf (PDF)
+[2025-11-06 21:17:11]   ✓ Processed Call-for-Proposal-Healthcare-Medtech.pdf (PDF)
+[2025-11-06 21:17:15]   ✓ Processed Chandigarh_UT_Report_10-06-2022.pdf (PDF)
+[2025-11-06 21:17:16]   ✓ Processed child_healthcare_grant_proposal.pdf (PDF)
+[2025-11-06 21:17:18]   ✓ Processed cyber-security-business-plan-example.pdf (PDF)
+[2025-11-06 21:17:19]   ✓ Processed example-proposals.pdf (PDF)
+[2025-11-06 21:17:24]   ✓ Processed GUIDELINES_FOR_SETTING_UP_OF_ATAL_INCUBATION_CENTRES_(AICs).pdf (PDF)
+[2025-11-06 21:17:25]   ✓ Processed IQTI-Proposal-for-CSR-1.1.pdf (PDF)
+[2025-11-06 21:17:27]   ✓ Processed Maharashtra_Report_26072020.pdf (PDF)
+[2025-11-06 21:17:28]   ✓ Processed NIRN-CIP-Implementation-Plan-Template-and-Examples-fillable-v1.pdf (PDF)
+[2025-11-06 21:17:29]   ✓ Processed proof_resources_grant1.pdf (PDF)
+[2025-11-06 21:17:29]   ✓ Processed StandardOperatingProcedureforReleaseofGrantstoSanctionedIncubators(Draft)-BvGBQg2e.pdf (PDF)
+[2025-11-06 21:17:42]   ✓ Processed 19930013813.pdf (PDF)
+[2025-11-06 21:17:55]   ✓ Processed Barruecopardo-MRE-JORC-Technical-Report-2023.pdf (PDF)
+[2025-11-06 21:17:55]   ✓ Processed Panimalar-UG-Project_Report-Format.pdf (PDF)
+[2025-11-06 21:17:56]   ✓ Processed Report-format-and-Guidelines.pdf (PDF)
+[2025-11-06 21:18:01]   ✓ Processed SE_Project_Report_Template.pdf (PDF)
+[2025-11-06 21:18:01]   ✓ Processed Technical-Report-Route-A-and-B-Guidance-Rebranded_1.pdf (PDF)
+[2025-11-06 21:18:04]   ✓ Processed technical_report_v5.pdf (PDF)
+[2025-11-06 21:18:04]    Training mode: Contrastive learning (21 documents)
+[2025-11-06 21:18:07]    Epoch 1/10 - Loss: 0.262884
+[2025-11-06 21:18:10]    Epoch 2/10 - Loss: 0.121907
+[2025-11-06 21:18:13]    Epoch 3/10 - Loss: 0.098364
+[2025-11-06 21:18:16]    Epoch 4/10 - Loss: 0.050028
+[2025-11-06 21:18:19]    Epoch 5/10 - Loss: 0.030478
+[2025-11-06 21:18:22]    Epoch 6/10 - Loss: 0.018949
+[2025-11-06 21:18:25]    Epoch 7/10 - Loss: 0.025870
+[2025-11-06 21:18:29]    Epoch 8/10 - Loss: 0.011964
+[2025-11-06 21:18:33]    Epoch 9/10 - Loss: 0.016009
+[2025-11-06 21:18:36]    Epoch 10/10 - Loss: 0.011005
+[2025-11-06 21:18:36]    Model saved: models\business_proposal_to_technical_report.pth
+[2025-11-06 21:18:36] ✅ Finished: business_proposal_to_technical_report
+[2025-11-06 21:18:36]    Model saved → models\business_proposal_to_technical_report.pth
+[2025-11-06 21:18:36]    Metadata → models\business_proposal_to_technical_report.json
+[2025-11-06 21:18:36] 
+🎉 All directional model trainings completed!
+[2025-11-06 21:18:36] ====================================================================================================
